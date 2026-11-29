@@ -1,1 +1,33 @@
-{"checked_at":"2026-11-22T20:13:13Z","items":[{"applies_to":"EB-1/EB-2 通用","evidence":"SUMMARY: the rule proposes 'eliminating further administration of Schedule A, which exempts certain job opportunities from the statutorily required labor market test' and 'strengthening the minimum standards of recruitment'. DATES: 'Interested persons are invited to submit written comments on all aspects of this proposed rule and the changes to the information collection on or before January 19, 2027.'","muse_score":4,"published":"2026-11-17","reason":"PERM 是 EB-2/EB-3 雇主担保绿卡的前置步骤；EB-1A 与 NIW 豁免劳工证、不受直接影响，但 Schedule A 第二组（科学与艺术杰出能力）取消与 EB-2 杰出能力直接相关，且雇主担保路径收紧改变了与 NIW 的比较。","source_type":"official","summary_zh":"劳工部拟议重写 PERM：取消 Schedule A，招聘改为线上且至少 90 天，裁员后两年内不得提交 PERM；意见截止 2027-01-19。","title":"Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program","type":"rule","url":"https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23370.htm"}],"notes":"12 月排期表截至 2026-11-22 仍未在国务院官网发布（12 月表页面返回 404，多家追踪站 11 月 18 日仍显示未发布），故本期无排期条目；USCIS 审理时间工具未见 11 月内新更新（EB-1A 32.5 个月、NIW 30 个月仍为 11 月 1 日数据）；AAO 未检索到 11 月 16 日至 23 日间新公布的 EB-1A/NIW 决定；11 月 20 日 USCIS 两项 SIJ 政策提示（PA-2026-17/18）属 EB-4，与本文件范围无关，未收录；DHS 取消既往批准尊重拟议规则与 60 天宽限期拟议规则的意见期已于 11 月 13 日与 11 月 10 日截止，属上期窗口，已收录于上期文件，不重复。","schema":"imm-1","window_from":"2026-11-16","window_to":"2026-11-23"}
+{
+  "schema": "imm-1",
+  "checked_at": "2026-11-29T20:26:00Z",
+  "window_from": "2026-11-23",
+  "window_to": "2026-11-30",
+  "items": [
+    {
+      "title": "Elite Visa Approvals Plunge Under Trump",
+      "url": "https://www.newsmax.com/newsfront/trump-immigration-visas/2026/11/27/id/1277708",
+      "source_type": "media",
+      "published": "2026-11-27",
+      "type": "other",
+      "applies_to": "EB-1A",
+      "summary_zh": "华盛顿邮报引USCIS数据：EB-1A批准率由拜登末期的约75%跌至2026年中约32%，2026财年前三季仅约5200人获批。",
+      "evidence": "The approval rate for EB-1A visa petitions plunged from 75% in the final months of the Biden administration to 32% by mid-2026, The Washington Post reported, citing federal immigration data. About 5,200 individuals secured approvals during the first three quarters of fiscal 2026, down from nearly 8,900 during the corresponding period in fiscal 2024. Immigration data analytics firm Lawfully projects that the approval rate fell further to about 27% in the final quarter of fiscal 2026, according to the Post.",
+      "reason": "EB-1A批准率大幅下滑，直接影响EB-1A申请人的获批预期与递件策略。",
+      "muse_score": 5
+    },
+    {
+      "title": "December 2026 Visa Bulletin",
+      "url": "https://www.murthy.com/2026/11/27/december-2026-visa-bulletin/",
+      "source_type": "media",
+      "published": "2026-11-27",
+      "type": "bulletin",
+      "applies_to": "EB-1/EB-2 通用",
+      "summary_zh": "国务院发布2026年12月排期表：EB-1、EB-2最终行动日与11月持平；USCIS指定12月职业类调身份使用递件表。",
+      "evidence": "Most employment-based cutoff dates remain unchanged from November. The EB1 category remains current for all chargeability areas except India and China; the cutoff date remains 01.Feb.2023 for India and 01.Aug.2023 for China. The EB2 cutoff date remains 01.Nov.2013 for India and 01.Oct.2021 for China; the cutoff date for all other chargeability areas, including Mexico and the Philippines, remains 01.Apr.2025. USCIS has designated the Dates for Filing chart, Chart B, for both family-sponsored and employment-based adjustment-of-status applications in December 2026.",
+      "reason": "12月排期表确定EB-1A与NIW申请人下月的最终行动日与递件表，EB-1/EB-2均未移动。",
+      "muse_score": 4
+    }
+  ],
+  "notes": "窗口2026-11-23至2026-11-30共收2条。核查未果：USCIS审理时间工具11月中旬数字与10月相同（EB-1A 32.5个月、NIW 30个月），窗口内无变化；未发现窗口内新的AAO先例决定或EB-1A/NIW新规；DHS取消既往批准遵从拟议规则（10月14日发布）与取消60天宽限期拟议规则（9月11日发布）均在窗口外，未重复收录；11月17日DOL PERM改革拟议规则已在上周收录，不重复。华盛顿邮报原文有付费墙，本条引用Newsmax 11月27日对该报道的转载；国务院12月排期表官网页未在检索中返回直接链接，本条引用Murthy律所11月27日同日解读。"
+}
