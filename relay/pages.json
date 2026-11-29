@@ -1,57 +1,117 @@
 {
-  "schema": "pages-1",
-  "checked_at": "2026-11-25T13:33:35Z",
+  "checked_at": "2026-11-29T13:30:37Z",
   "items": [
     {
-      "title": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil's Unreasonable Acts, Policies, and Practices",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable",
       "category": "biz",
+      "evidence": "依据第10908号公告（232条款汽车关税）；现有美产含量认定有效期延至2027年3月1日；2027年3月1日及之后进口的车型须于2026年12月30日前提交材料，认定有效至2028年3月1日前进口的汽车；2028年3月1日及之后进口的车型须于2027年11月30日前提交材料；2026年11月27日起可开始提交。",
+      "page": "Federal Register",
+      "published": "2026-11-27",
       "source_type": "official",
-      "published": "2026-11-25",
+      "summary_zh": "商务部延长232汽车关税下USMCA汽车美产含量认定提交期限，现有认定有效期延至2027年3月1日。",
+      "title": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24076/extending-deadlines-for-submissions-by-importers-of-automobiles-qualifying-for-preferential-tariff"
+    },
+    {
+      "title": "Visa Bulletin For December 2026",
+      "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+      "category": "imm",
+      "source_type": "official",
+      "published": "2026-11-27",
+      "page": "Visa Bulletin",
+      "summary_zh": "国务院发布2026年12月排期表：EB-1中国01AUG23、EB-2中国01OCT21、EB-5 01JAN17；USCIS指定递件表用于12月身份调整申请。",
+      "evidence": "EB-1中国01AUG23、印度01FEB23；EB-2中国01OCT21、印度01NOV13；EB-5非预留中国01JAN17；F2A终裁日22NOV26；F3墨西哥15JUL02；F4菲律宾15MAY09；USCIS指定递件表（Dates for Filing）用于12月身份调整申请。"
+    },
+    {
+      "category": "biz",
+      "evidence": "功能分阶段推出，2026年12月1日前覆盖全部卖家；审核约3个日历日，通过后1个日历日内更新评分；同一订单同一指标最多申诉3次；同一申诉单最多可含30个订单或会话。",
+      "page": "TikTok Shop",
+      "published": "2026-11-26",
+      "source_type": "official",
+      "summary_zh": "TikTok Shop上线店铺评分指标申诉功能，卖家可在卖家中心对因不可控因素受影响的合规指标申诉，申诉通过后自动修正评分。",
+      "title": "[New Feature] Appeal eligible Store Rating metrics in Seller Center",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
+    },
+    {
+      "category": "biz",
+      "evidence": "以“缺乏证据”为由拒绝须提供打包视频或照片；以“包裹已成功送达所提供地址”或“商品已发货请等待”为由拒绝须提供签收证明照片。",
+      "page": "TikTok Shop",
+      "published": "2026-11-26",
+      "source_type": "official",
+      "summary_zh": "TikTok Shop更新拒绝买家售后申请时的举证要求，按拒绝理由区分须提供的证据类型。",
+      "title": "Aftersales Rejection Evidence Requirements",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
+    },
+    {
+      "category": "biz",
+      "evidence": "六项检查包括2小时内回复买家消息、按时履约、发对商品并妥善包装、包装或配方变更后更新商品信息、AI生成内容须与实物相符、服饰类须提供带单位的准确尺码表。",
+      "page": "TikTok Shop",
+      "published": "2026-11-26",
+      "source_type": "official",
+      "summary_zh": "12.12大促临近，TikTok Shop提醒卖家做好六项检查，避免违规、订单中断，保持销售势头。",
+      "title": "[Policy Reminder] 12.12 Is Coming! Protect Your Sales with These 6 Essential Checks",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
+    },
+    {
+      "category": "biz",
+      "evidence": "2026年12月15日起生效；新企业卖家在入驻时提交，现有卖家变更店铺所有权为企业时须提交法定代表人证件及授权书（LOA）。",
+      "page": "TikTok Shop",
+      "published": "2026-11-26",
+      "source_type": "official",
+      "summary_zh": "自2026年12月15日起，企业卖家须提交法定代表人身份证或护照。",
+      "title": "[Policy Update] Updated Corporate Seller Document Requirements",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
+    },
+    {
+      "category": "biz",
+      "evidence": "中国最高20%（附件A商品10%）、越南35%、印度25%、新加坡20%、孟加拉/柬埔寨/印尼/马来西亚/泰国18%、欧盟/日本/韩国/瑞士/台湾15%；书面意见及听证申请截至2027年1月5日，听证会2027年1月25日；墨西哥、挪威暂未认定。",
       "page": "USTR",
-      "summary_zh": "USTR就修改巴西301措施征求意见，拟对超配额食糖加征关税、对巴西产整机加征10%关税，书面意见截至12月30日。",
-      "evidence": "拟对超配额食糖加征特定关税、对巴西产整机加征10%从价关税；听证出席申请截至2026年12月7日，书面意见截至2026年12月30日，听证会2027年1月14日。"
-    },
-    {
-      "title": "Oakdale Visa Fraud Scheme Ringleader Sentenced to 10 Years in Federal Prison; Four Co-Conspirators Also Sentenced to Five Years Each",
-      "url": "https://www.uscis.gov/newsroom/news-releases/oakdale-visa-fraud-scheme-ringleader-sentenced-to-10-years-in-federal-prison-four-co-conspirators",
-      "category": "imm",
+      "published": "2026-11-25",
       "source_type": "official",
-      "published": "2026-11-23",
-      "page": "USCIS Newsroom",
-      "summary_zh": "USCIS协助调查的奥克代尔签证欺诈案主犯被判10年监禁，四名同谋各判5年。",
-      "evidence": "主犯Chandrakant Patel被判120个月监禁，四名同谋各60个月；骗局约2020年11月至2025年7月，以虚假持械抢劫报告为签证申请人伪造受害身份；刑满后Patel将被驱逐。"
+      "summary_zh": "USTR认定14个经济体结构性产能过剩做法不合理，拟加征关税：中国最高20%、越南35%、印度25%；书面意见截至2027年1月5日。",
+      "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     },
     {
-      "title": "Addressing Program Integrity Concerns in Special Immigrant Juvenile Petitions",
-      "url": "https://www.uscis.gov/policy-manual/updates",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-11-20",
-      "page": "USCIS Policy Manual Updates",
-      "summary_zh": "USCIS发布SIJ申请政策指引，要求逐案审查州法院命令事实依据与DHS同意要件，立即生效。",
-      "evidence": "政策指引PA-2026-17于2026年11月20日发布并立即生效，适用于当日待审或之后提交的I-360申请；修订政策手册第6卷J部分第1至4章；反馈期截至2026年12月21日。"
-    },
-    {
-      "title": "Special Immigrant Juvenile Adjustment of Status",
-      "url": "https://www.uscis.gov/policy-manual/updates",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-11-20",
-      "page": "USCIS Policy Manual Updates",
-      "summary_zh": "USCIS发布SIJ身份调整政策指引，申请人除满足资格外还须证明应获有利裁量，立即生效。",
-      "evidence": "政策指引PA-2026-18于2026年11月20日发布并立即生效，适用于当日待审或之后提交的SIJ类I-485申请；此前已批准的I-360可因欺诈、虚假陈述或明显错误被撤销；反馈期截至2026年12月21日。"
-    },
-    {
-      "title": "Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries",
-      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23435/safety-standard-for-button-cell-or-coin-batteries-and-consumer-products-containing-such-batteries",
       "category": "biz",
+      "evidence": "拟对超配额食糖加征特定关税、对巴西产整机加征10%从价关税；听证出席申请截至2026年12月7日，书面意见截至2026年12月30日，听证会2027年1月14日。",
+      "page": "USTR",
+      "published": "2026-11-25",
       "source_type": "official",
-      "published": "2026-11-18",
-      "page": "CPSC",
-      "summary_zh": "CPSC直接最终规则将纽扣电池强制安全标准由ANSI/UL 4200A-2023更新为2026版，2027年2月13日生效。",
-      "evidence": "直接最终规则（91 FR 74086），16 CFR第1263部分由ANSI/UL 4200A-2023更新为ANSI/UL 4200A-2026；2027年2月13日生效，如2026年12月18日前收到重大不利意见则撤回。"
+      "summary_zh": "USTR就修改巴西301措施征求意见，拟对超配额食糖加征关税、对巴西产整机加征10%关税，书面意见截至12月30日。",
+      "title": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil's Unreasonable Acts, Policies, and Practices",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
+    },
+    {
+      "category": "biz",
+      "evidence": "54-Record, Type 11 新增 11 Alpha/Numeric format；CERT部署2026年12月3日，PROD部署2026年12月17日；适用汽车、中重型车辆及发动机零部件。",
+      "page": "CSMS",
+      "published": "2026-11-25",
+      "source_type": "official",
+      "summary_zh": "CBP更新汽车零部件抵扣许可格式，ACE报关单摘要CATAIR新增11位字母数字格式，12月3日上线测试环境，12月17日上线生产环境。",
+      "title": "Update to ACE Entry Summary Create/Update CATAIR: New Auto Part Offset License Format",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43424b1"
+    },
+    {
+      "category": "biz",
+      "evidence": "Quota Periods: January 1, 2027 – December 31, 2027；Opening Date: Monday, January 4, 2027；Mandarins/Satsumas, in airtight containers, HTSUS Chapter 20 subheadings；开盘日12:01 am后至08:30 am ET前提交的报关按08:30 am计，超限额按比例分配。",
+      "page": "CSMS",
+      "published": "2026-11-25",
+      "source_type": "official",
+      "summary_zh": "CBP发布2027年柑橘罐头配额公告QB 27-219，配额期2027年1月1日至12月31日，2027年1月4日（周一）开放，适用HTSUS第20章相关子目。",
+      "title": "Information: Quota Bulletin 27-219 2027 Mandarins/Satsumas",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4341551"
+    },
+    {
+      "category": "imm",
+      "evidence": "主犯Chandrakant Patel被判120个月监禁，四名同谋各60个月；骗局约2020年11月至2025年7月，以虚假持械抢劫报告为签证申请人伪造受害身份；刑满后Patel将被驱逐。",
+      "page": "USCIS Newsroom",
+      "published": "2026-11-23",
+      "source_type": "official",
+      "summary_zh": "USCIS协助调查的奥克代尔签证欺诈案主犯被判10年监禁，四名同谋各判5年。",
+      "title": "Oakdale Visa Fraud Scheme Ringleader Sentenced to 10 Years in Federal Prison; Four Co-Conspirators Also Sentenced to Five Years Each",
+      "url": "https://www.uscis.gov/newsroom/news-releases/oakdale-visa-fraud-scheme-ringleader-sentenced-to-10-years-in-federal-prison-four-co-conspirators"
     }
   ],
-  "notes": "亚马逊费用页可读且无变化（Professional计划39.99美元/月，佣金表不变），FBA费用指南为常驻说明页、无新费率变化，均不写条目。TikTok Shop卖家政策中心可读，最新公告仍为11月12日（3条卖家公告，均已出窗），窗内无新公告。CBP CSMS经实时浏览器核对：窗内共3条，11月23日2027年经纪人年费缴纳日（非关税/申报/清关/保证金内容，未收录）、11月19日ACE维护与ACE开发部署日程（均不在范围，未收录）；11月24日、25日无消息。联邦公报按Section 301（58份）、Section 232（22份）、Harmonized Tariff Schedule（10份）三个关键词检索窗内文件，USTR、商务部BIS、海关CBP均无在范围内的文件；巴西301联邦公报通知为预发布版、预计11月26日刊登，不在本窗。联邦公报API的agencies参数返回{\"errors\":{\"agencies\":\"invalid value\"}}（实时浏览器复核确认），本次改用关键词检索加人工筛选。国务院12月排期表截至11月24日仍未发布，官网仍为11月表（另有周一21:20排期任务跟进）。USCIS政策手册更新页本轮可读（上轮Akamai拦截已解除），11月20日两条SIJ政策指引已核实收录。上轮文件中的3条CSMS（11月16-17日）已出窗，不再保留。"
+  "notes": "亚马逊费用页可读且无变化（Professional计划39.99美元/月，佣金表不变），FBA费用指南为常驻说明页、无新费率变化，均不写条目。TikTok Shop卖家政策中心可读，11月26日新增4条卖家公告（店铺评分申诉、售后举证要求、12.12提醒、企业卖家证件要求），已收录；同日2条创作者公告非卖家公告，未收录。CBP CSMS窗内共3条：11月25日2条在范围内已收录（ACE报关单摘要CATAIR汽车零部件抵扣许可新格式、2027年柑橘罐头配额公告QB 27-219）；11月23日报关行年度许可费缴纳日不在范围，未收录；11月24、26-29日无消息。USCIS Newsroom可读，窗内仅11月23日奥克代尔案1条（已保留）；政策手册更新页可读，窗内无新更新，11月20日两条SIJ指引已出窗。国务院12月排期表已发布（2026年11月27日），经实时浏览器核对官方页全文；排期表文件内载日期为2026年11月13日；USCIS指定递件表（Chart B）用于12月身份调整申请（uscis.gov/visabulletininfo核实）。USTR窗内3条新闻稿：巴西301（已保留）与14个经济体“产能过剩”301已收录；中美农业工作组首次会议纪要未宣布休战或关税安排，未收录。联邦公报按Section 301（35份）、Section 232（15份）、Harmonized Tariff Schedule（5份）、exclusion（27份）检索窗内文件，仅1条在范围（商务部国际贸易管理局ITA发布，2026-24076，232汽车关税USMCA美产含量认定延期）；巴西301联邦公报通知（USTR 2026-24231）实际刊登日为11月30日，窗外，下轮收录。联邦公报页面文本抓取被机器人验证拦截，本轮经官方API读取全文。CPSC窗内仅1条新闻发布（11月25日法院裁决支持CPSC电商产品安全案），不在eFiling/儿童产品证书/强制标准范围内，未收录；召回公告按规则不收。11月18日纽扣电池标准条目已出窗。上轮文件中的2条USCIS政策手册指引（11月20日）与CPSC纽扣电池条目（11月18日）已出窗，不再保留。",
+  "schema": "pages-1"
 }
