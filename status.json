@@ -1,6 +1,1 @@
-{
-  "schema": "relay-status-1",
-  "last_attempt_at": "2026-11-23T13:22:34Z",
-  "visa": {"ok": true, "error": ""},
-  "pt": {"ok": false, "error": "egov.uscis.gov 被 Cloudflare 拦截（Attention Required，Ray ID a5f07ada5bfbeb16），未读到数据；pt_relay.json 保持上一次成功的内容不动"}
-}
+{"last_attempt_at":"2026-11-30T02:58:00Z","pt":{"error":"","ok":true},"schema":"relay-status-1","visa":{"error":"","ok":true}}
