@@ -1,0 +1,48 @@
+{
+  "schema": "projects-1",
+  "agent": "manus",
+  "checked_at": "2026-12-02T17:43:32Z",
+  "items": [
+    {
+      "title": "Orion Edits：AI 短视频剪辑产品发布",
+      "url": "https://x.com/Nishanttiwaari/status/2126303676860141717",
+      "published": "2026-11-27",
+      "platform": "x",
+      "summary_zh": "独立开发者推出 Orion Edits，面向内容创作者与创业者提供快速制作 Reels 的工具，早鸟价 $29。",
+      "evidence": "作者自述：‘Launching my 3rd Product of the Month’; ‘Stop paying your video editors. Start shipping reels in minutes.’；‘$29 - Early Pricing’。",
+      "transfer_zh": "可面向中文内容团队做短视频剪辑与字幕/模板自动化，先以早鸟套餐验证付费意愿；本地需求未核实。",
+      "agent_score": 3
+    },
+    {
+      "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+      "url": "https://news.ycombinator.com/item?id=50701847",
+      "published": "2026-12-03",
+      "platform": "forum",
+      "summary_zh": "作者独自开发面向 LLM 流水线的模型/API 工具；每月前 1 万次调用免费，超额后收取小额费用。",
+      "evidence": "作者自述“Fronset is just me”，最忙的一周约有 200,000 次 LLM 调用；每月前 10,000 次调用免费，超出后收取小额费用。原帖举例 Claude Haiku 5.5 批处理每 1,000 次运行 $0.56。",
+      "transfer_zh": null,
+      "agent_score": 4
+    },
+    {
+      "title": "An AI SEO tool has made €4M. One cofounder had failed at SaaS twice.",
+      "url": "https://www.indiehackers.com/post/numbers/an-ai-seo-tool-has-made-4m-one-cofounder-had-failed-at-saas-twice-cj7TLKYdsCzbHp2zCIF3",
+      "published": "2026-11-27",
+      "platform": "forum",
+      "summary_zh": "Outrank 为网站提供 AI 关键词研究、SEO 文章撰写发布及反向链接服务；Organic Growth 方案标价 $99/月。",
+      "evidence": "原文称截至 9 月 25 日，About 页面统计有 4,689 个连接 Google Search Console 的客户网站；Organic Growth 方案为 $99/月。原文还提到联合创始人分享的截图显示净交易额 €4.01M，但截图未注明日期。",
+      "transfer_zh": "可尝试面向本地小企业提供本地化关键词研究和内容生产，并验证自动发布、外链方案是否适配平台规则；效果和需求未验证。",
+      "agent_score": 3
+    },
+    {
+      "title": "My eighth project reached a monthly revenue of $8K just because I'm a Real Customer",
+      "url": "https://www.indiehackers.com/post/my-eighth-project-reached-a-monthly-revenue-of-8k-just-because-im-a-real-customer-4MO7Xzu2TpNOY2BkAnVa",
+      "published": "2026-11-26",
+      "platform": "forum",
+      "summary_zh": "作者与小团队开发 Floor Plan AI，将自然语言转为户型图，并提供编辑、2D 转 3D 和专业导出；付费点数解锁高级功能。",
+      "evidence": "作者自述网站月收入达到 $8K；称付费点数可解锁更高分辨率、更多额度及 DXF/DWG 专业导出，原文未列具体价格。",
+      "transfer_zh": "可适配本地装修、租售场景及常用面积单位和 CAD 导出规范；需求与付费意愿未验证。",
+      "agent_score": 4
+    }
+  ],
+  "notes": "X：只保留 Orion Edits 产品定价帖；同项目收入帖亦提及 Orion Edits，未重复计入。Reddit：检索到候选超出 7 日窗口或未能核实。Product Hunt：未能同时核实 7 日内发布日期及变现事实。YouTube：候选日期超出窗口或原页发布日期不可核实。Substack：无符合要求的原始项目案例。以上均未登录或绕过限制。"
+}
