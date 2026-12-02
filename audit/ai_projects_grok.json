@@ -1,0 +1,48 @@
+{
+  "schema": "projects-1",
+  "agent": "grok",
+  "checked_at": "2026-12-02T17:00:00Z",
+  "items": [
+    {
+      "title": "Solo dev AI-built Slotbound game: $1.33M gross first week on Steam",
+      "url": "https://ludo.ai/blog/how-slotbound-was-made-ai-tools",
+      "published": "2026-11-25",
+      "platform": "web",
+      "summary_zh": "韩国独立开发者Min Kim（Optima Arch）用AI几乎写完全部代码，开发老虎机召唤军队的roguelite游戏Slotbound，Steam首周售出超20万份，毛收入133万美元。",
+      "evidence": "Steam数据与开发者分享：首周200,000+ copies，$1,332,409 gross revenue；demo阶段已超10万wishlist。",
+      "transfer_zh": "用Claude/Cursor等AI工具快速做类似简单机制+随机组合的独立游戏或小工具，Steam/itch发布，中文市场可做本地化或仿制玩法。",
+      "agent_score": 5
+    },
+    {
+      "title": "Vibe-coded LinkedIn automation SaaS: ~$11K in 8 months, ~50 users",
+      "url": "https://www.reddit.com/r/StartupSoloFounder/comments/1y5vv6m/i_quit_my_job_to_vibe_code_a_linkedin_automation/",
+      "published": "2026-11-26",
+      "platform": "reddit",
+      "summary_zh": "创始人用AI工具从零开发更安全的LinkedIn自动化SaaS（找高意向线索并发送连接+跟进），8个月约50活跃用户，累计收入约1.1万美元。",
+      "evidence": "自述：$11k in 8 months，almost 50 active users。",
+      "transfer_zh": "用AI快速做垂直销售自动化工具（LinkedIn/微信/小红书等），卖给B2B销售或代理，中文版可针对国内平台合规场景。",
+      "agent_score": 4
+    },
+    {
+      "title": "Building AI agents for hotels: up to €3,600/month",
+      "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1y57jkf/how_i_made_3600month_building_ai_agents_for_hotels/",
+      "published": "2026-11-25",
+      "platform": "reddit",
+      "summary_zh": "25岁自学者为德国酒店软件公司客户开发AI邮件预订处理agent，处理预订邮件提取日期房间等信息，月收入最高达3600欧元。",
+      "evidence": "自述：earned me up to €3,600 per month。",
+      "transfer_zh": "用AI agent针对酒店/民宿/餐饮预订邮件或客服场景做定制自动化，按项目或月费卖给国内中小酒店/OTA。",
+      "agent_score": 4
+    },
+    {
+      "title": "52 AI businesses in 26 weeks: $116 total revenue so far",
+      "url": "https://www.reddit.com/r/Solopreneur/comments/1yaauzt/halfway_through_building_52_businesses_in_52/",
+      "published": "2026-12-01",
+      "platform": "reddit",
+      "summary_zh": "营销代理创始人用AI每周做一个小项目，26周完成26个，累计收入116.36美元（主要来自Amazon联盟礼品站、Claude技能售卖和一本书）。",
+      "evidence": "自述：26 shipped，$116.36 total（gift finder $64.81，Claude skill $29，book 1 copy）。",
+      "transfer_zh": "用AI批量做微工具/模板/联盟站并快速上线测试，适合低成本验证信息差产品。",
+      "agent_score": 3
+    }
+  ],
+  "notes": "X搜索过去7天以新闻和讨论为主，少见带具体收入数字的原创小项目帖；Facebook公开可访问内容极有限，无法有效检索。主要依赖公开网页与Reddit。Slotbound证据最充分且被多方报道。未登录任何平台。"
+}
