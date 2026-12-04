@@ -1,48 +1,68 @@
 {
   "schema": "projects-1",
   "agent": "manus",
-  "checked_at": "2026-12-02T17:43:32Z",
+  "checked_at": "2026-12-04T23:07:39Z",
   "items": [
     {
-      "title": "Orion Edits：AI 短视频剪辑产品发布",
-      "url": "https://x.com/Nishanttiwaari/status/2126303676860141717",
-      "published": "2026-11-27",
+      "title": "Michael Aubry 的 Wireflow.ai：AI 广告与商品内容工具",
+      "url": "https://x.com/michaelaubry/status/2127528004226302362",
+      "published": "2026-11-30",
       "platform": "x",
-      "summary_zh": "独立开发者推出 Orion Edits，面向内容创作者与创业者提供快速制作 Reels 的工具，早鸟价 $29。",
-      "evidence": "作者自述：‘Launching my 3rd Product of the Month’; ‘Stop paying your video editors. Start shipping reels in minutes.’；‘$29 - Early Pricing’。",
-      "transfer_zh": "可面向中文内容团队做短视频剪辑与字幕/模板自动化，先以早鸟套餐验证付费意愿；本地需求未核实。",
-      "agent_score": 3
-    },
-    {
-      "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
-      "url": "https://news.ycombinator.com/item?id=50701847",
-      "published": "2026-12-03",
-      "platform": "forum",
-      "summary_zh": "作者独自开发面向 LLM 流水线的模型/API 工具；每月前 1 万次调用免费，超额后收取小额费用。",
-      "evidence": "作者自述“Fronset is just me”，最忙的一周约有 200,000 次 LLM 调用；每月前 10,000 次调用免费，超出后收取小额费用。原帖举例 Claude Haiku 5.5 批处理每 1,000 次运行 $0.56。",
-      "transfer_zh": null,
+      "summary_zh": "Michael Aubry称AI内容工具Wireflow.ai数月内达到7,000美元MRR，产品覆盖广告、商品图与视频制作。",
+      "evidence": "Michael Aubry 在原帖自述 Wireflow.ai「to $7k MRR in a few months」。原帖产品卡将 Wireflow 描述为 AI Ads、Product Photos and Video；营收数字为作者自述。",
+      "transfer_zh": "可验证本地商家对 AI 广告素材生成工具的付费需求，并以月订阅小规模试销；仅为未经验证的适配设想。",
       "agent_score": 4
     },
     {
-      "title": "An AI SEO tool has made €4M. One cofounder had failed at SaaS twice.",
-      "url": "https://www.indiehackers.com/post/numbers/an-ai-seo-tool-has-made-4m-one-cofounder-had-failed-at-saas-twice-cj7TLKYdsCzbHp2zCIF3",
-      "published": "2026-11-27",
+      "title": "Starter Story：Sanskar 的单人应用组合",
+      "url": "https://x.com/starter_story/status/2127473140649644058",
+      "published": "2026-11-30",
+      "platform": "x",
+      "summary_zh": "Starter Story转述Sanskar独自开发30多个应用，其中8款有收入，约1,000名客户按月付费。",
+      "evidence": "Starter Story 原帖转述 Sanskar 的经历：30+ apps、8 款产品赚钱、约 1,000 名客户每月付费、6 年累计收入 $1M；并称 Sheet AI 达到 $2K MRR。上述为原帖对创办者经历的转述。",
+      "transfer_zh": "可测试面向本地办公场景的单功能浏览器扩展或Workspace插件，先做预售验证再开发；此为未经验证的适配想法。",
+      "agent_score": 4
+    },
+    {
+      "title": "A founder says listings inside AI apps like ChatGPT helped him reach $6M ARR",
+      "url": "https://www.indiehackers.com/post/case-studies/a-founder-says-listings-inside-ai-apps-like-chatgpt-helped-him-reach-6m-arr-r3SJ1utbhpCJ1ac3ab1M",
+      "published": "2026-12-03",
       "platform": "forum",
-      "summary_zh": "Outrank 为网站提供 AI 关键词研究、SEO 文章撰写发布及反向链接服务；Organic Growth 方案标价 $99/月。",
-      "evidence": "原文称截至 9 月 25 日，About 页面统计有 4,689 个连接 Google Search Console 的客户网站；Organic Growth 方案为 $99/月。原文还提到联合创始人分享的截图显示净交易额 €4.01M，但截图未注明日期。",
-      "transfer_zh": "可尝试面向本地小企业提供本地化关键词研究和内容生产，并验证自动发布、外链方案是否适配平台规则；效果和需求未验证。",
+      "summary_zh": "Postiz创办人称AI应用目录是其重要获客来源之一，ARR已超过600万美元。",
+      "evidence": "原文称「Postiz has passed $6 million in ARR, Nevo David says」，并称 AI 应用目录是其主要客源之一；作者自述 2026 年 11 月 Stripe 收款为 $547,746。",
+      "transfer_zh": "可测试将小型SaaS提交至AI工具目录并追踪导流转化；效果尚未验证。",
+      "agent_score": 4
+    },
+    {
+      "title": "A founder is third on Marc Lou's hackathon board a day after his launch",
+      "url": "https://www.indiehackers.com/post/numbers/a-founder-is-third-on-marc-lous-hackathon-board-a-day-after-his-launch-c52mxziwQqKWRmVPgTlt",
+      "published": "2026-12-02",
+      "platform": "forum",
+      "summary_zh": "Ernesto Lopez称AI反应影片素材产品VolumeReel上线7小时收入约10,446美元，1,300条片段售49美元。",
+      "evidence": "原文称 Lopez 推出售卖 AI 生成反应片段的 VolumeReel，售价为「$49 lifetime deal for 1,300 clips」；他称首小时收入 $3,200、七小时 $10,446。另述竞赛榜列 $14,208，该榜单数字不等于利润。",
+      "transfer_zh": "可测试合规授权的AI生成反应类素材包一次性售卖；需先核验肖像、素材授权及本地平台规则，收入不代表可复制常态。",
       "agent_score": 3
     },
     {
-      "title": "My eighth project reached a monthly revenue of $8K just because I'm a Real Customer",
-      "url": "https://www.indiehackers.com/post/my-eighth-project-reached-a-monthly-revenue-of-8k-just-because-im-a-real-customer-4MO7Xzu2TpNOY2BkAnVa",
-      "published": "2026-11-26",
+      "title": "Reaching $12k in monthly sales by building with AI and launching on AppSumo",
+      "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
+      "published": "2026-12-03",
       "platform": "forum",
-      "summary_zh": "作者与小团队开发 Floor Plan AI，将自然语言转为户型图，并提供编辑、2D 转 3D 和专业导出；付费点数解锁高级功能。",
-      "evidence": "作者自述网站月收入达到 $8K；称付费点数可解锁更高分辨率、更多额度及 DXF/DWG 专业导出，原文未列具体价格。",
-      "transfer_zh": "可适配本地装修、租售场景及常用面积单位和 CAD 导出规范；需求与付费意愿未验证。",
+      "summary_zh": "Daniel Pope称其AI辅助打造的The Marketing Vault服务320多家企业，月毛销售约12,000美元。",
+      "evidence": "Daniel Pope 自述首版约一个月、约 $750 建成；截至 2026-10-31 月毛销售约 $12,000，320 多家企业（免费及付费）使用，订阅价为 $67/月或 $497/年。原文称其使用 Lovable、Claude、Gemini 和 OpenAI。",
+      "transfer_zh": "可将既有专业服务流程产品化为带上下文记忆的AI工作流；本地需求与价格需另行验证。",
+      "agent_score": 5
+    },
+    {
+      "title": "Orthogonal",
+      "url": "https://www.producthunt.com/products/orthogonal",
+      "published": "2026-12-03",
+      "platform": "web",
+      "summary_zh": "Orthogonal称其AI代理数据市场连接100多个API提供方，数据卖家可自行定价，平台处理账单与付款。",
+      "evidence": "联合创始人 Christian Pickett 的原帖称代理可调用「100+ providers」，并写道「Sell data? List your API, set your own price, and we handle billing and payouts.」",
+      "transfer_zh": "可探索本地垂直数据API市集，让小型数据商自定调用价格并自动结算；需求与合规性仍待验证。",
       "agent_score": 4
     }
   ],
-  "notes": "X：只保留 Orion Edits 产品定价帖；同项目收入帖亦提及 Orion Edits，未重复计入。Reddit：检索到候选超出 7 日窗口或未能核实。Product Hunt：未能同时核实 7 日内发布日期及变现事实。YouTube：候选日期超出窗口或原页发布日期不可核实。Substack：无符合要求的原始项目案例。以上均未登录或绕过限制。"
+  "notes": "仅纳入 2026-11-29 至 2026-12-05 发布且原帖日期可读、原文可公开访问的候选。Reddit：未找到合格候选；可读的部分帖子超出时限、属于引流获客或无具体项目营收/客户事实。Hacker News：一则首日收入 $65 的候选所连项目页为登录页，项目详情不可读，故排除；其余无合格候选。Product Hunt：仅纳入 Orthogonal；Nashra仅见免费层上限，hiCreator仅见折扣而无明确售价或营收，均不纳入。YouTube：核读原始视频页后无合格候选。Substack：未找到合格的公开原文；一篇相关旧文超出时限且正文付费墙。Facebook未监测。未登录或绕过任何限制。"
 }
