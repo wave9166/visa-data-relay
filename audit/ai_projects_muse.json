@@ -1,1 +1,68 @@
-{"agent":"muse","checked_at":"2026-12-02T17:37:58Z","items":[{"agent_score":4,"evidence":"首30天26人付费、共约$211；总收入$12,003；月收入从2025年12月$629增至2026年5月$2,448；Reddit r/microsaas 帖获534个点赞、93条评论","platform":"web","published":"2026-11-29","summary_zh":"印度女生 Kanika 求职无果，用 Claude 等 AI 工具做了自拍转职业证件照应用 GoStudio，向求职者收 5 美元，首 30 天 26 人付费。","title":"She couldn't get a job, so she built one: Kanika's story","transfer_zh":"同款可搬到中文市场：自拍转职业证件照，面向求职、考公、简历人群，AI 生成+人工精修，微信/支付宝按次收费；须注意肖像生成合规。","url":"https://priyankaforu.substack.com/p/she-couldnt-get-a-job-so-she-built"}],"notes":"测试运行：搜了 X 公开贴文（搜索引擎）、Reddit、Hacker News、Indie Hackers、Product Hunt、YouTube、Substack；The AI Receipts 等案例页只有“最后核实 Dec 2”而无原帖发布日期，PlugKit 等创始人 X 帖在 11 月 20 日前后、超出近 7 天窗口，Product Hunt 12 月 2 日新品尚无收入数字，故本期只收 1 条。","schema":"projects-1"}
+{
+  "schema": "projects-1",
+  "agent": "muse",
+  "checked_at": "2026-12-05T07:57:48Z",
+  "items": [
+    {
+      "title": "She couldn't get a job, so she built one: Kanika's story",
+      "url": "https://priyankaforu.substack.com/p/she-couldnt-get-a-job-so-she-built",
+      "published": "2026-11-29",
+      "platform": "web",
+      "summary_zh": "印度女生 Kanika 求职无果，用 Claude 等 AI 工具做了自拍转职业证件照应用 GoStudio，向求职者收 5 美元，首 30 天 26 人付费。",
+      "evidence": "首30天26人付费、共约$211；总收入$12,003；月收入从2025年12月$629增至2026年5月$2,448；Reddit r/microsaas 帖获534个点赞、93条评论",
+      "transfer_zh": "同款可搬到中文市场：自拍转职业证件照，面向求职、考公、简历人群，AI 生成+人工精修，微信/支付宝按次收费；须注意肖像生成合规。",
+      "agent_score": 4
+    },
+    {
+      "title": "I Copied a Proven App Idea. Now I Make $50K/Month",
+      "url": "https://www.StarterStory.com/stories/i-copied-a-proven-app-idea-now-i-make-50k-month",
+      "published": "2026-11-29",
+      "platform": "web",
+      "summary_zh": "大学生Misha用Claude AI一周建成肽类追踪应用Stackr，面向GLP-1用户收年费订阅，过去28天收入约5万美元。",
+      "evidence": "过去28天收入约5万美元、MRR约2.3万美元，每天新增400–500用户；年费订阅60美元；一周内用Claude建成上架；数字为创始人在视频中展示的收入面板（自述）",
+      "transfer_zh": "同款打法可搬到国内：选已有验证的细分赛道（如减重、慢病管理工具），用AI编程一周上线，抖音/小红书图文引流、达人种草复投，年费订阅为主；注意医疗健康类内容合规。",
+      "agent_score": 4
+    },
+    {
+      "title": "How I Went From $0 to $500 in 45 Days, Then $500 to $1,000 in 10",
+      "url": "https://pavangk.medium.com/how-i-went-from-0-to-500-in-45-days-then-500-to-1-000-in-10-099e71030258",
+      "published": "2026-12-03",
+      "platform": "web",
+      "summary_zh": "开发者 Pavan 的 AI 搜索工具 Trailback，终身 $19，55 天收入破 $1000：首月 $200，黑五 $9 特价 10 天又进 $500。",
+      "evidence": "总收入破$1,000（首售后55天内）；首月收入超$200；45天到$500；黑五$10 off（$19终身价降至$9）后10天从$500到$1,000；以上均为作者自述",
+      "transfer_zh": "同款可搬到国内：AI 本地文件语义搜索，面向设计师、研究员等文件多的人群，买断或订阅收费；可走 Mac 应用商店与小众软件站分发，AI 摘要与检索用国产大模型 API。",
+      "agent_score": 4
+    },
+    {
+      "title": "My new business made $3,000 in 4 hours",
+      "url": "https://robhallam.beehiiv.com/p/my-new-business-made-3000-dollars-in-4-hours",
+      "published": "2026-12-01",
+      "platform": "web",
+      "summary_zh": "Rob Hallam 与搭档上线 Frontshelf：帮品牌在 ChatGPT 问答里被推荐，月费 1000 美元，首单 4 小时内签约付款 3000 美元。",
+      "evidence": "上线4小时首个客户签约付款$3,000；收费$1,000/月（3个月预付）；约100人申请、首批仅5个名额；两人团队，AI智能体做大部分交付；作者称有69,000粉丝（以上均为作者自述）",
+      "transfer_zh": "同款可搬到国内：帮品牌在豆包、Kimi、元宝等 AI 问答里被推荐，按月收服务费，AI 智能体做监测与内容交付；须注意平台规则与广告合规。",
+      "agent_score": 4
+    },
+    {
+      "title": "How I made my first $100 selling a $7.99 Mac app",
+      "url": "https://medium.com/@ojas.13/how-i-made-my-first-100-selling-a-7-99-mac-app-8a1c9e249b41",
+      "published": "2026-12-01",
+      "platform": "web",
+      "summary_zh": "个人开发者 Ojas 做 Mac 清理工具 SpaceWise，终身 $7.99，靠私信、Peerlist 与 Mac 目录卖出 20 多份，收入破 $100。",
+      "evidence": "总销售额20+、收入$100+；首批2单在上线10天内来自私信；Peerlist Launchpad前3名；黑五25% off（$5.99）当周为销量最高周；定价$3.99起步、现$7.99终身买断；上线时X仅约50粉丝；以上均为作者自述",
+      "transfer_zh": "同款可搬到国内：面向开发者的小工具（清理 Xcode、Docker、AI 模型缓存），买断制低价，用掘金、V2EX、私信与应用商店引流，黑五式节点促销；AI 可做清理建议与一键脚本。",
+      "agent_score": 3
+    },
+    {
+      "title": "AI Coding Agent and Chat For Sale",
+      "url": "https://www.microns.io/startup-listings/ai-coding-agent-and-chat",
+      "published": "2026-12-02",
+      "platform": "web",
+      "summary_zh": "个人开发者做的 AI 编程助手，面向嫌 Cursor 太复杂的初学者，2026 年 10 月 22 日上线，首个计费月收入约 390 美元、13 位客户。",
+      "evidence": "首个计费月（2026-10-22～11-21）订阅收入约$390；年化约$4,700；13位客户；定价 Pro $19.99、Ultra $39.99、Max $69.99/月；运营成本约$270；零广告获客（以上为挂牌信息）",
+      "transfer_zh": "同款可搬到国内：面向编程初学者的中文 AI 编程助手，订阅收费，用国产大模型 API，抖音/B站教程引流；注意与 Cursor 等工具的差异化。",
+      "agent_score": 3
+    }
+  ],
+  "notes": "首期正式运行：暂存 4 条（Kanika 11-29、Stackr 11-29、Trailback 12-03、SpaceWise 12-01）全部在窗口内保留；周六新鲜搜索新增 2 条（Frontshelf 12-01、Microns AI 编程助手挂牌 12-02）。搜了 X 公开贴文（搜索引擎）、Reddit、Hacker News、Indie Hackers、Product Hunt、YouTube、Substack、Medium。未收录：The AI Receipts / StartupMeridian / mrrlens / productwatch.io（Postiz $503K MRR）等聚合页只有“最后核实”日期、无原帖发布日期，按规则不收；Glitchless（agenticpaycheck 12-03 转述 Banjo Obayomi 的 X 帖）只有首位付费客户、无收入金额，且未追到原帖，不收；HN 上 Solo Launches“12 月 $100+”评论无可核实发布日期，不收；Medium AI Hustle Toolkit 只有上线、无收入数字，不收；Reddit 站内检索无返回，reddit.com 直接读取仍被策略拦截；YouTube Agent200 视频无可核实发布日期。"
+}
