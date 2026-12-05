@@ -1,117 +1,457 @@
 {
-  "checked_at": "2026-11-29T13:30:37Z",
+  "schema": "pages-1",
+  "checked_at": "2026-12-05T11:20:14Z",
   "items": [
     {
+      "title": "Prohibited Products Policy",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1399532709988097&from=new-and-updated&role=1&identity=1",
       "category": "biz",
-      "evidence": "依据第10908号公告（232条款汽车关税）；现有美产含量认定有效期延至2027年3月1日；2027年3月1日及之后进口的车型须于2026年12月30日前提交材料，认定有效至2028年3月1日前进口的汽车；2028年3月1日及之后进口的车型须于2027年11月30日前提交材料；2026年11月27日起可开始提交。",
+      "source_type": "official",
+      "published": "2026-12-05",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop禁售品政策更新：燃油系统与三元催化器清洁剂、排放控制失效装置等列为禁售",
+      "evidence": "Fuel system and catalytic converter cleaners列为禁售；DPF、SCR/DEF、EGR、三元催化器等排放控制删除/旁通产品禁售；违规可导致下架、扣分或丧失销售权限"
+    },
+    {
+      "title": "How to Handle a Return & Refund Request",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4110375504234258&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-05",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop退货与退款请求处理指南更新",
+      "evidence": null
+    },
+    {
+      "title": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
       "page": "Federal Register",
-      "published": "2026-11-27",
-      "source_type": "official",
-      "summary_zh": "商务部延长232汽车关税下USMCA汽车美产含量认定提交期限，现有认定有效期延至2027年3月1日。",
-      "title": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24076/extending-deadlines-for-submissions-by-importers-of-automobiles-qualifying-for-preferential-tariff"
+      "summary_zh": "USTR对美国协调关税表作技术性修正",
+      "evidence": "对美国协调关税表（HTSUS）作技术性修正，修正内容见公告附件"
     },
     {
-      "title": "Visa Bulletin For December 2026",
-      "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+      "title": "How a Refund without a Return Works",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4242075890206516&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop无退货退款机制说明更新",
+      "evidence": null
+    },
+    {
+      "title": "CSMS # 70593634 - Information: Quota Bulletin 27-209 2027 Ice Cream",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352c62",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-209：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Ice Cream (HTSUS Chapter 21, AUSN 5)"
+    },
+    {
+      "title": "CSMS # 70593591 - Information: Quota Bulletin 27-205 2027 Dairy Products",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352c37",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-205：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Dairy Products (HTSUS Chapter 04, AUSN 10)"
+    },
+    {
+      "title": "CSMS # 70593587 - Information: Quota Bulletin 27-204 2027 Dried Milk and Cream",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352c33",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-204：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Dried Milk and Cream (HTSUS Chapter 04)"
+    },
+    {
+      "title": "CSMS # 70593515 - Information: Quota Bulletin 27-206 2027 Milk and Cream Condensed or Evaporated",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352beb",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-206：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Milk and Cream Condensed or Evaporated (HTSUS Chapter 04)"
+    },
+    {
+      "title": "CSMS # 70593426 - Information: Quota Bulletin 27-503 2027 Other Brooms",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352b92",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-503：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Other Brooms (HTSUS subheading 9603.10.40)"
+    },
+    {
+      "title": "CSMS # 70593405 - Information: Quota Bulletin 27-207 2027 Dried Milk, Cream and Whey",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352b7d",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-207：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Dried Milk, Cream and Whey (HTSUS Chapter 04)"
+    },
+    {
+      "title": "CSMS # 70593404 - Information: Quota Bulletin 27-202 2027 Whole Milk",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352b7c",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-202：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Whole Milk (HTSUS subheading 0401.20)"
+    },
+    {
+      "title": "CSMS # 70593107 - Information: Quota Bulletin 27-203 2027 Milk and Cream",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352a53",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-203：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Milk and Cream (HTSUS Chapter 04, AUSN 5)"
+    },
+    {
+      "title": "CSMS # 70593105 - Information: Quota Bulletin 27-504 2027 Whiskbrooms",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4352a51",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-04",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-504：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Whiskbrooms (HTSUS subheading 9603.10.05)"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of the European Union Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定欧盟结构性产能过剩做法不合理，拟对全部产品加征最高15%附加关税征求意见",
+      "evidence": "拟对European Union全部产品加征最高15%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Vietnam Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定越南结构性产能过剩做法不合理，拟对全部产品加征最高35%附加关税征求意见",
+      "evidence": "拟对Vietnam全部产品加征最高35%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定泰国结构性产能过剩做法不合理，拟对全部产品加征最高18%附加关税征求意见",
+      "evidence": "拟对Thailand全部产品加征最高18%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定台湾结构性产能过剩做法不合理，拟对全部产品加征最高15%附加关税征求意见",
+      "evidence": "拟对Taiwan全部产品加征最高15%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Switzerland Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24547/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定瑞士结构性产能过剩做法不合理，拟对全部产品加征最高15%附加关税征求意见",
+      "evidence": "拟对Switzerland全部产品加征最高15%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Singapore Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24546/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定新加坡结构性产能过剩做法不合理，拟对全部产品加征最高20%附加关税征求意见",
+      "evidence": "拟对Singapore全部产品加征最高20%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Malaysia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定马来西亚结构性产能过剩做法不合理，拟对全部产品加征最高18%附加关税征求意见",
+      "evidence": "拟对Malaysia全部产品加征最高18%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定韩国结构性产能过剩做法不合理，拟对全部产品加征最高15%附加关税征求意见",
+      "evidence": "拟对Korea全部产品加征最高15%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Japan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定日本结构性产能过剩做法不合理，拟对全部产品加征最高15%附加关税征求意见",
+      "evidence": "拟对Japan全部产品加征最高15%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Indonesia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定印度尼西亚结构性产能过剩做法不合理，拟对全部产品加征最高18%附加关税征求意见",
+      "evidence": "拟对Indonesia全部产品加征最高18%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定印度结构性产能过剩做法不合理，拟对全部产品加征最高25%附加关税征求意见",
+      "evidence": "拟对India全部产品加征最高25%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定中国结构性产能过剩做法不合理，拟对全部产品加征最高20%附加关税征求意见",
+      "evidence": "拟对China全部产品加征最高20%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定柬埔寨结构性产能过剩做法不合理，拟对全部产品加征最高18%附加关税征求意见",
+      "evidence": "拟对Cambodia全部产品加征最高18%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "Federal Register",
+      "summary_zh": "USTR认定孟加拉国结构性产能过剩做法不合理，拟对全部产品加征最高18%附加关税征求意见",
+      "evidence": "拟对Bangladesh全部产品加征最高18%附加关税（个别产品除外）；书面意见截止2027年1月5日，听证会2027年1月25日"
+    },
+    {
+      "title": "Intellectual Property Policy",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop知识产权政策更新：实用新型专利侵权投诉改走IPPC提交",
+      "evidence": "实用新型专利侵权投诉须通过知识产权保护中心（IPPC）提交，须附权属证明、专利副本、侵权链接与权利要求对照表；未经授权使用他人商标、版权、设计专利均被禁止"
+    },
+    {
+      "title": "CSMS # 70580692 - GUIDANCE: Section 232 Duties on Imports of Polysilicon and Polysilicon Derivatives",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-03",
+      "page": "CSMS",
+      "summary_zh": "CBP发布多晶硅232关税申报指引：2026年12月4日起加征10%–15%从价税及最低进口价税",
+      "evidence": "2026年12月4日起生效；从价附加税10%–15%（HTSUS 9903.45.40–42），另加最低进口价税（9903.45.43–50）；依据第11052号公告（2026年8月6日，91 FR 51975）"
+    },
+    {
+      "title": "LIVE Auction: Requirements & Guidelines",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=6110392477746958&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop直播拍卖规则更新：卖家须账户健康评分高于150，惊喜套装仅限收藏品",
+      "evidence": "卖家LIVE拍卖资格须AHR高于150；与联盟创作者合作须SPS不低于3.5且AHR不低于200；Surprise Set仅限收藏品类"
+    },
+    {
+      "title": "CSMS # 70574968 - Harmonized System Update (HSU) 2629",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434e378",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "CSMS",
+      "summary_zh": "CBP发布协调制度更新HSU 2629：含205条关税记录，2027年蘑菇与蜂蜜评估费率更新",
+      "evidence": "205条协调关税记录、1553条ABI记录；2027年美国农业部蘑菇与蜂蜜委员会评估费率更新，2027年1月1日生效"
+    },
+    {
+      "title": "CSMS # 70574932 - Harmonized System Update (HSU) 2628",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434e354",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "CSMS",
+      "summary_zh": "CBP发布协调制度更新HSU 2628：含340条关税记录，更新部分HTS记录到期日",
+      "evidence": "340条协调关税记录、2369条ABI记录；更新部分HTS记录到期日，涉及484(f)委员会年终变更与年度分阶段税率调整"
+    },
+    {
+      "title": "CSMS # 70573802 - Updated Version of the ACE Error Dictionary CATAIR Now Available",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434deea",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "CSMS",
+      "summary_zh": "CBP发布新版ACE错误字典CATAIR v57，新增895验证并更新888说明",
+      "evidence": "ACE错误字典CATAIR v57；新增验证895（US IOR RECORD INDICATOR MISSING），更新888说明"
+    },
+    {
+      "title": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "USTR",
+      "summary_zh": "USTR称格里尔已认定多国结构性产能过剩做法不合理并提议采取应对措施，农场主与制造商表示支持",
+      "evidence": "格里尔认定多国制造领域结构性产能过剩与生产的做法不合理、负担或限制美国商业，并提议采取应对措施以消除这些做法"
+    },
+    {
+      "title": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-02",
+      "page": "USTR",
+      "summary_zh": "USTR称格里尔上周提议修改对巴西301措施，农民与企业表示支持",
+      "evidence": "上周格里尔提议修改2026年7月15日宣布的对巴西301措施；拟议修改旨在促使巴西取消不合理做法、建立更公平竞争环境"
+    },
+    {
+      "title": "CSMS # 70566355 - Information: Quota Bulletin 27-217 2027 Chocolate Crumb",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434c1d3",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-01",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-217：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Chocolate Crumb (HTSUS Chapter 18)"
+    },
+    {
+      "title": "CSMS # 70565329 - Information: Quota Bulletin 27-220 2027 Olives",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434bdd1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-01",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-220：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Olives (HTSUS Chapters 7 and 20, AUSN 4 and 5)"
+    },
+    {
+      "title": "2026 Black Friday & Cyber Monday (BFCM) & Holiday Haul (HH) Seller Campaign Guide",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-01",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop黑五与假日季大促卖家指南更新：参选门槛与退货窗口延长",
+      "evidence": "参选须SPS不低于3.5、近30天迟发率不高于20%、AHR宜高于150；2026年11月11日16:00 PT至12月31日23:59 PT售出商品可退至2027年2月10日；12月2日至5日订单履约时限延长1个工作日"
+    },
+    {
+      "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-11-30",
+      "page": "Federal Register",
+      "summary_zh": "USTR提议修改对巴西301措施：食糖改按每公斤计征，取消成品飞机豁免改征10%从价税",
+      "evidence": "原蔗糖$0.44/kg、甜菜糖与精制糖$0.60/kg（替代原25%从价税），成品飞机10%从价税；书面意见截止2026年12月30日，听证会2027年1月14日，出庭申请截止2026年12月7日"
+    },
+    {
+      "title": "CSMS # 70553593 - Information: Quota Bulletin 27-211 2027 Peanut Butter and Paste",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4348ff9",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-11-30",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-211：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Peanut Butter and Paste (HTSUS Chapter 20, AUSN 5)"
+    },
+    {
+      "title": "CSMS # 70553371 - Information: Quota Bulletin 27-218 2027 Infant Formula",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4348f1b",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-11-30",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-218：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Infant Formula (HTSUS Chapter 19, AUSN 2)"
+    },
+    {
+      "title": "CSMS # 70553315 - Information: Quota Bulletin 27-216 2027 Chocolate",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4348ee3",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-11-30",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-216：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Chocolate (HTSUS Chapter 18, AUSN 2)"
+    },
+    {
+      "title": "CSMS # 70553093 - Information: Quota Bulletin 27-501 2027 Animal Feed",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4348e05",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-11-30",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年配额公告QB 27-501：配额期2027年全年，2027年1月4日开放",
+      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; commodity: Animal Feed (HTSUS Chapter 23)"
+    },
+    {
+      "title": "[读取失败] USCIS Newsroom：被 Akamai 拦截，页面打不开",
+      "url": "https://www.uscis.gov/newsroom/news-releases",
       "category": "imm",
       "source_type": "official",
-      "published": "2026-11-27",
-      "page": "Visa Bulletin",
-      "summary_zh": "国务院发布2026年12月排期表：EB-1中国01AUG23、EB-2中国01OCT21、EB-5 01JAN17；USCIS指定递件表用于12月身份调整申请。",
-      "evidence": "EB-1中国01AUG23、印度01FEB23；EB-2中国01OCT21、印度01NOV13；EB-5非预留中国01JAN17；F2A终裁日22NOV26；F3墨西哥15JUL02；F4菲律宾15MAY09；USCIS指定递件表（Dates for Filing）用于12月身份调整申请。"
-    },
-    {
-      "category": "biz",
-      "evidence": "功能分阶段推出，2026年12月1日前覆盖全部卖家；审核约3个日历日，通过后1个日历日内更新评分；同一订单同一指标最多申诉3次；同一申诉单最多可含30个订单或会话。",
-      "page": "TikTok Shop",
-      "published": "2026-11-26",
-      "source_type": "official",
-      "summary_zh": "TikTok Shop上线店铺评分指标申诉功能，卖家可在卖家中心对因不可控因素受影响的合规指标申诉，申诉通过后自动修正评分。",
-      "title": "[New Feature] Appeal eligible Store Rating metrics in Seller Center",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
-    },
-    {
-      "category": "biz",
-      "evidence": "以“缺乏证据”为由拒绝须提供打包视频或照片；以“包裹已成功送达所提供地址”或“商品已发货请等待”为由拒绝须提供签收证明照片。",
-      "page": "TikTok Shop",
-      "published": "2026-11-26",
-      "source_type": "official",
-      "summary_zh": "TikTok Shop更新拒绝买家售后申请时的举证要求，按拒绝理由区分须提供的证据类型。",
-      "title": "Aftersales Rejection Evidence Requirements",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
-    },
-    {
-      "category": "biz",
-      "evidence": "六项检查包括2小时内回复买家消息、按时履约、发对商品并妥善包装、包装或配方变更后更新商品信息、AI生成内容须与实物相符、服饰类须提供带单位的准确尺码表。",
-      "page": "TikTok Shop",
-      "published": "2026-11-26",
-      "source_type": "official",
-      "summary_zh": "12.12大促临近，TikTok Shop提醒卖家做好六项检查，避免违规、订单中断，保持销售势头。",
-      "title": "[Policy Reminder] 12.12 Is Coming! Protect Your Sales with These 6 Essential Checks",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
-    },
-    {
-      "category": "biz",
-      "evidence": "2026年12月15日起生效；新企业卖家在入驻时提交，现有卖家变更店铺所有权为企业时须提交法定代表人证件及授权书（LOA）。",
-      "page": "TikTok Shop",
-      "published": "2026-11-26",
-      "source_type": "official",
-      "summary_zh": "自2026年12月15日起，企业卖家须提交法定代表人身份证或护照。",
-      "title": "[Policy Update] Updated Corporate Seller Document Requirements",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4293090979596049&lang=en"
-    },
-    {
-      "category": "biz",
-      "evidence": "中国最高20%（附件A商品10%）、越南35%、印度25%、新加坡20%、孟加拉/柬埔寨/印尼/马来西亚/泰国18%、欧盟/日本/韩国/瑞士/台湾15%；书面意见及听证申请截至2027年1月5日，听证会2027年1月25日；墨西哥、挪威暂未认定。",
-      "page": "USTR",
-      "published": "2026-11-25",
-      "source_type": "official",
-      "summary_zh": "USTR认定14个经济体结构性产能过剩做法不合理，拟加征关税：中国最高20%、越南35%、印度25%；书面意见截至2027年1月5日。",
-      "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
-    },
-    {
-      "category": "biz",
-      "evidence": "拟对超配额食糖加征特定关税、对巴西产整机加征10%从价关税；听证出席申请截至2026年12月7日，书面意见截至2026年12月30日，听证会2027年1月14日。",
-      "page": "USTR",
-      "published": "2026-11-25",
-      "source_type": "official",
-      "summary_zh": "USTR就修改巴西301措施征求意见，拟对超配额食糖加征关税、对巴西产整机加征10%关税，书面意见截至12月30日。",
-      "title": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil's Unreasonable Acts, Policies, and Practices",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
-    },
-    {
-      "category": "biz",
-      "evidence": "54-Record, Type 11 新增 11 Alpha/Numeric format；CERT部署2026年12月3日，PROD部署2026年12月17日；适用汽车、中重型车辆及发动机零部件。",
-      "page": "CSMS",
-      "published": "2026-11-25",
-      "source_type": "official",
-      "summary_zh": "CBP更新汽车零部件抵扣许可格式，ACE报关单摘要CATAIR新增11位字母数字格式，12月3日上线测试环境，12月17日上线生产环境。",
-      "title": "Update to ACE Entry Summary Create/Update CATAIR: New Auto Part Offset License Format",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43424b1"
-    },
-    {
-      "category": "biz",
-      "evidence": "Quota Periods: January 1, 2027 – December 31, 2027；Opening Date: Monday, January 4, 2027；Mandarins/Satsumas, in airtight containers, HTSUS Chapter 20 subheadings；开盘日12:01 am后至08:30 am ET前提交的报关按08:30 am计，超限额按比例分配。",
-      "page": "CSMS",
-      "published": "2026-11-25",
-      "source_type": "official",
-      "summary_zh": "CBP发布2027年柑橘罐头配额公告QB 27-219，配额期2027年1月1日至12月31日，2027年1月4日（周一）开放，适用HTSUS第20章相关子目。",
-      "title": "Information: Quota Bulletin 27-219 2027 Mandarins/Satsumas",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4341551"
-    },
-    {
-      "category": "imm",
-      "evidence": "主犯Chandrakant Patel被判120个月监禁，四名同谋各60个月；骗局约2020年11月至2025年7月，以虚假持械抢劫报告为签证申请人伪造受害身份；刑满后Patel将被驱逐。",
+      "published": null,
       "page": "USCIS Newsroom",
-      "published": "2026-11-23",
+      "summary_zh": "USCIS新闻稿页被Akamai拦截无法打开，窗口期内有无新稿无法核实",
+      "evidence": null
+    },
+    {
+      "title": "[读取失败] USCIS Policy Manual 更新页：被 Akamai 拦截，页面打不开",
+      "url": "https://www.uscis.gov/policy-manual/updates",
+      "category": "imm",
       "source_type": "official",
-      "summary_zh": "USCIS协助调查的奥克代尔签证欺诈案主犯被判10年监禁，四名同谋各判5年。",
-      "title": "Oakdale Visa Fraud Scheme Ringleader Sentenced to 10 Years in Federal Prison; Four Co-Conspirators Also Sentenced to Five Years Each",
-      "url": "https://www.uscis.gov/newsroom/news-releases/oakdale-visa-fraud-scheme-ringleader-sentenced-to-10-years-in-federal-prison-four-co-conspirators"
+      "published": null,
+      "page": "USCIS Policy Manual Updates",
+      "summary_zh": "USCIS政策手册更新页被Akamai拦截无法打开，窗口期内有无新更新无法核实",
+      "evidence": null
     }
   ],
-  "notes": "亚马逊费用页可读且无变化（Professional计划39.99美元/月，佣金表不变），FBA费用指南为常驻说明页、无新费率变化，均不写条目。TikTok Shop卖家政策中心可读，11月26日新增4条卖家公告（店铺评分申诉、售后举证要求、12.12提醒、企业卖家证件要求），已收录；同日2条创作者公告非卖家公告，未收录。CBP CSMS窗内共3条：11月25日2条在范围内已收录（ACE报关单摘要CATAIR汽车零部件抵扣许可新格式、2027年柑橘罐头配额公告QB 27-219）；11月23日报关行年度许可费缴纳日不在范围，未收录；11月24、26-29日无消息。USCIS Newsroom可读，窗内仅11月23日奥克代尔案1条（已保留）；政策手册更新页可读，窗内无新更新，11月20日两条SIJ指引已出窗。国务院12月排期表已发布（2026年11月27日），经实时浏览器核对官方页全文；排期表文件内载日期为2026年11月13日；USCIS指定递件表（Chart B）用于12月身份调整申请（uscis.gov/visabulletininfo核实）。USTR窗内3条新闻稿：巴西301（已保留）与14个经济体“产能过剩”301已收录；中美农业工作组首次会议纪要未宣布休战或关税安排，未收录。联邦公报按Section 301（35份）、Section 232（15份）、Harmonized Tariff Schedule（5份）、exclusion（27份）检索窗内文件，仅1条在范围（商务部国际贸易管理局ITA发布，2026-24076，232汽车关税USMCA美产含量认定延期）；巴西301联邦公报通知（USTR 2026-24231）实际刊登日为11月30日，窗外，下轮收录。联邦公报页面文本抓取被机器人验证拦截，本轮经官方API读取全文。CPSC窗内仅1条新闻发布（11月25日法院裁决支持CPSC电商产品安全案），不在eFiling/儿童产品证书/强制标准范围内，未收录；召回公告按规则不收。11月18日纽扣电池标准条目已出窗。上轮文件中的2条USCIS政策手册指引（11月20日）与CPSC纽扣电池条目（11月18日）已出窗，不再保留。",
-  "schema": "pages-1"
+  "notes": "亚马逊卖家博客可读，最新一篇为11月19日（AI工具主题），窗口内无卖家政策、资质、合规或禁售类别公告。国务院1月排期表未发布，官网最新仍为2026年12月表，Upcoming显示Coming Soon。CPSC新闻页可读，12月3日为假日安全提醒、11月25日为法院裁决支持CPSC电商产品安全案，均不在eFiling/儿童产品证书/强制标准范围内；窗口内无符合范围条目，召回公告按规则不收。CBP CSMS窗口内共25条：15条配额公告（27-204同日重复发了两次、内容相同，只收一条）、多晶硅232指引、HSU 2628/2629、ACE错误字典v57已收录；其余6条不在范围未收（12月4日空运舱单通知延迟3条、Schedule K港口代码季度更新、12月贸易执法网络研讨会提醒、12月1日ACE生产维护）。TikTok Shop卖家政策列表可读，第2页首项为11月19日，窗口内无遗漏；两篇退货退款指南正文为图片、文本无法提取，证据为null；《How a Refund without a Return Works》文章页脚注更新于12/04/2026（美国时间），列表页显示12月5日，按文章页脚注记为12月4日。联邦公报按Section 301、Section 232、Harmonized Tariff Schedule、exclusion检索：USTR/BIS/CBP范围内共16条已收录；exclusion关键词无USTR/BIS/CBP文件；CSMS提及的商务部多晶硅HTS澄清通知在联邦公报API中未查到窗内刊登记录，未收录。USTR新闻稿11月28日至30日无新发布（11月列表最新为11月25日）。上轮11条全部出窗，未保留。USCIS Newsroom与政策手册更新页在实浏览器中均被Akamai全站拦截（首页亦然），已按规则各写一条[读取失败]。"
 }
