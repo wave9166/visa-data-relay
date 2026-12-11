@@ -1,68 +1,28 @@
 {
   "schema": "projects-1",
   "agent": "manus",
-  "checked_at": "2026-12-04T23:07:39Z",
+  "checked_at": "2026-12-11T23:10:53Z",
   "items": [
     {
-      "title": "Michael Aubry 的 Wireflow.ai：AI 广告与商品内容工具",
-      "url": "https://x.com/michaelaubry/status/2127528004226302362",
-      "published": "2026-11-30",
-      "platform": "x",
-      "summary_zh": "Michael Aubry称AI内容工具Wireflow.ai数月内达到7,000美元MRR，产品覆盖广告、商品图与视频制作。",
-      "evidence": "Michael Aubry 在原帖自述 Wireflow.ai「to $7k MRR in a few months」。原帖产品卡将 Wireflow 描述为 AI Ads、Product Photos and Video；营收数字为作者自述。",
-      "transfer_zh": "可验证本地商家对 AI 广告素材生成工具的付费需求，并以月订阅小规模试销；仅为未经验证的适配设想。",
-      "agent_score": 4
-    },
-    {
-      "title": "Starter Story：Sanskar 的单人应用组合",
-      "url": "https://x.com/starter_story/status/2127473140649644058",
-      "published": "2026-11-30",
-      "platform": "x",
-      "summary_zh": "Starter Story转述Sanskar独自开发30多个应用，其中8款有收入，约1,000名客户按月付费。",
-      "evidence": "Starter Story 原帖转述 Sanskar 的经历：30+ apps、8 款产品赚钱、约 1,000 名客户每月付费、6 年累计收入 $1M；并称 Sheet AI 达到 $2K MRR。上述为原帖对创办者经历的转述。",
-      "transfer_zh": "可测试面向本地办公场景的单功能浏览器扩展或Workspace插件，先做预售验证再开发；此为未经验证的适配想法。",
-      "agent_score": 4
-    },
-    {
-      "title": "A founder says listings inside AI apps like ChatGPT helped him reach $6M ARR",
-      "url": "https://www.indiehackers.com/post/case-studies/a-founder-says-listings-inside-ai-apps-like-chatgpt-helped-him-reach-6m-arr-r3SJ1utbhpCJ1ac3ab1M",
-      "published": "2026-12-03",
+      "title": "Underpriced AI：二手商品 AI 估价与上架工具",
+      "url": "https://www.indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I",
+      "published": "2026-12-11",
       "platform": "forum",
-      "summary_zh": "Postiz创办人称AI应用目录是其重要获客来源之一，ARR已超过600万美元。",
-      "evidence": "原文称「Postiz has passed $6 million in ARR, Nevo David says」，并称 AI 应用目录是其主要客源之一；作者自述 2026 年 11 月 Stripe 收款为 $547,746。",
-      "transfer_zh": "可测试将小型SaaS提交至AI工具目录并追踪导流转化；效果尚未验证。",
-      "agent_score": 4
-    },
-    {
-      "title": "A founder is third on Marc Lou's hackathon board a day after his launch",
-      "url": "https://www.indiehackers.com/post/numbers/a-founder-is-third-on-marc-lous-hackathon-board-a-day-after-his-launch-c52mxziwQqKWRmVPgTlt",
-      "published": "2026-12-02",
-      "platform": "forum",
-      "summary_zh": "Ernesto Lopez称AI反应影片素材产品VolumeReel上线7小时收入约10,446美元，1,300条片段售49美元。",
-      "evidence": "原文称 Lopez 推出售卖 AI 生成反应片段的 VolumeReel，售价为「$49 lifetime deal for 1,300 clips」；他称首小时收入 $3,200、七小时 $10,446。另述竞赛榜列 $14,208，该榜单数字不等于利润。",
-      "transfer_zh": "可测试合规授权的AI生成反应类素材包一次性售卖；需先核验肖像、素材授权及本地平台规则，收入不代表可复制常态。",
-      "agent_score": 3
-    },
-    {
-      "title": "Reaching $12k in monthly sales by building with AI and launching on AppSumo",
-      "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
-      "published": "2026-12-03",
-      "platform": "forum",
-      "summary_zh": "Daniel Pope称其AI辅助打造的The Marketing Vault服务320多家企业，月毛销售约12,000美元。",
-      "evidence": "Daniel Pope 自述首版约一个月、约 $750 建成；截至 2026-10-31 月毛销售约 $12,000，320 多家企业（免费及付费）使用，订阅价为 $67/月或 $497/年。原文称其使用 Lovable、Claude、Gemini 和 OpenAI。",
-      "transfer_zh": "可将既有专业服务流程产品化为带上下文记忆的AI工作流；本地需求与价格需另行验证。",
+      "summary_zh": "Frank Kratzer独自运营 Underpriced AI，为二手商品照片估价并生成上架信息，按扫描额度订阅收费。",
+      "evidence": "Kratzer自述独自经营；约9,900个账户、约350名付费订户、约$4,500 MRR；产品记录40,000+次扫描、1,470笔销售/$76,800；套餐价$9/月（45次扫描）、$15/月、$29/月，另有最高$199/月方案。",
+      "transfer_zh": "面向本地二手卖家，尝试接入合规可用的成交数据，提供图片识别、成交价参考和刊登文案；按查询额度订阅并验证数据授权与付费需求。",
       "agent_score": 5
     },
     {
-      "title": "Orthogonal",
-      "url": "https://www.producthunt.com/products/orthogonal",
-      "published": "2026-12-03",
-      "platform": "web",
-      "summary_zh": "Orthogonal称其AI代理数据市场连接100多个API提供方，数据卖家可自行定价，平台处理账单与付款。",
-      "evidence": "联合创始人 Christian Pickett 的原帖称代理可调用「100+ providers」，并写道「Sell data? List your API, set your own price, and we handle billing and payouts.」",
-      "transfer_zh": "可探索本地垂直数据API市集，让小型数据商自定调用价格并自动结算；需求与合规性仍待验证。",
-      "agent_score": 4
+      "title": "Orion AI：Claude Code 开发的保险代理 CRM",
+      "url": "https://x.com/makefunai/status/2129860733827477742",
+      "published": "2026-12-07",
+      "platform": "x",
+      "summary_zh": "makedotfun称，Colton Holland用Claude Code开发保险代理CRM Orion AI；转述其7月单月收入$112K、10月售出。",
+      "evidence": "@makefunai 原帖转述 Holland 自述：Orion AI 在 7 月达到 $112,000 单月收入，并于 10 月售出。",
+      "transfer_zh": "面向本地保险代理人，试做线索管理、跟进提醒与客户记录的轻量CRM；用中文语音或文档抽取减少录入，按席位订阅并验证合规与付费需求。",
+      "agent_score": 3
     }
   ],
-  "notes": "仅纳入 2026-11-29 至 2026-12-05 发布且原帖日期可读、原文可公开访问的候选。Reddit：未找到合格候选；可读的部分帖子超出时限、属于引流获客或无具体项目营收/客户事实。Hacker News：一则首日收入 $65 的候选所连项目页为登录页，项目详情不可读，故排除；其余无合格候选。Product Hunt：仅纳入 Orthogonal；Nashra仅见免费层上限，hiCreator仅见折扣而无明确售价或营收，均不纳入。YouTube：核读原始视频页后无合格候选。Substack：未找到合格的公开原文；一篇相关旧文超出时限且正文付费墙。Facebook未监测。未登录或绕过任何限制。"
+  "notes": "Indie Hackers发布日期为搜索结果展示的2026-12-11元数据；文章正文未重复显示日期。Reddit候选原帖被网络安全拦截，未尝试绕过；YouTube候选页未显示可读发布日期，未投稿。Substack文章转引的Medium原文日期为2025-12-24，超出期限。Facebook未监测，按授权范围不登录或抓取。"
 }
