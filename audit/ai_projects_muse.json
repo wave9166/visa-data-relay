@@ -1,68 +1,108 @@
 {
-  "schema": "projects-1",
-  "agent": "muse",
-  "checked_at": "2026-12-05T07:57:48Z",
-  "items": [
-    {
-      "title": "She couldn't get a job, so she built one: Kanika's story",
-      "url": "https://priyankaforu.substack.com/p/she-couldnt-get-a-job-so-she-built",
-      "published": "2026-11-29",
-      "platform": "web",
-      "summary_zh": "印度女生 Kanika 求职无果，用 Claude 等 AI 工具做了自拍转职业证件照应用 GoStudio，向求职者收 5 美元，首 30 天 26 人付费。",
-      "evidence": "首30天26人付费、共约$211；总收入$12,003；月收入从2025年12月$629增至2026年5月$2,448；Reddit r/microsaas 帖获534个点赞、93条评论",
-      "transfer_zh": "同款可搬到中文市场：自拍转职业证件照，面向求职、考公、简历人群，AI 生成+人工精修，微信/支付宝按次收费；须注意肖像生成合规。",
-      "agent_score": 4
-    },
-    {
-      "title": "I Copied a Proven App Idea. Now I Make $50K/Month",
-      "url": "https://www.StarterStory.com/stories/i-copied-a-proven-app-idea-now-i-make-50k-month",
-      "published": "2026-11-29",
-      "platform": "web",
-      "summary_zh": "大学生Misha用Claude AI一周建成肽类追踪应用Stackr，面向GLP-1用户收年费订阅，过去28天收入约5万美元。",
-      "evidence": "过去28天收入约5万美元、MRR约2.3万美元，每天新增400–500用户；年费订阅60美元；一周内用Claude建成上架；数字为创始人在视频中展示的收入面板（自述）",
-      "transfer_zh": "同款打法可搬到国内：选已有验证的细分赛道（如减重、慢病管理工具），用AI编程一周上线，抖音/小红书图文引流、达人种草复投，年费订阅为主；注意医疗健康类内容合规。",
-      "agent_score": 4
-    },
-    {
-      "title": "How I Went From $0 to $500 in 45 Days, Then $500 to $1,000 in 10",
-      "url": "https://pavangk.medium.com/how-i-went-from-0-to-500-in-45-days-then-500-to-1-000-in-10-099e71030258",
-      "published": "2026-12-03",
-      "platform": "web",
-      "summary_zh": "开发者 Pavan 的 AI 搜索工具 Trailback，终身 $19，55 天收入破 $1000：首月 $200，黑五 $9 特价 10 天又进 $500。",
-      "evidence": "总收入破$1,000（首售后55天内）；首月收入超$200；45天到$500；黑五$10 off（$19终身价降至$9）后10天从$500到$1,000；以上均为作者自述",
-      "transfer_zh": "同款可搬到国内：AI 本地文件语义搜索，面向设计师、研究员等文件多的人群，买断或订阅收费；可走 Mac 应用商店与小众软件站分发，AI 摘要与检索用国产大模型 API。",
-      "agent_score": 4
-    },
-    {
-      "title": "My new business made $3,000 in 4 hours",
-      "url": "https://robhallam.beehiiv.com/p/my-new-business-made-3000-dollars-in-4-hours",
-      "published": "2026-12-01",
-      "platform": "web",
-      "summary_zh": "Rob Hallam 与搭档上线 Frontshelf：帮品牌在 ChatGPT 问答里被推荐，月费 1000 美元，首单 4 小时内签约付款 3000 美元。",
-      "evidence": "上线4小时首个客户签约付款$3,000；收费$1,000/月（3个月预付）；约100人申请、首批仅5个名额；两人团队，AI智能体做大部分交付；作者称有69,000粉丝（以上均为作者自述）",
-      "transfer_zh": "同款可搬到国内：帮品牌在豆包、Kimi、元宝等 AI 问答里被推荐，按月收服务费，AI 智能体做监测与内容交付；须注意平台规则与广告合规。",
-      "agent_score": 4
-    },
-    {
-      "title": "How I made my first $100 selling a $7.99 Mac app",
-      "url": "https://medium.com/@ojas.13/how-i-made-my-first-100-selling-a-7-99-mac-app-8a1c9e249b41",
-      "published": "2026-12-01",
-      "platform": "web",
-      "summary_zh": "个人开发者 Ojas 做 Mac 清理工具 SpaceWise，终身 $7.99，靠私信、Peerlist 与 Mac 目录卖出 20 多份，收入破 $100。",
-      "evidence": "总销售额20+、收入$100+；首批2单在上线10天内来自私信；Peerlist Launchpad前3名；黑五25% off（$5.99）当周为销量最高周；定价$3.99起步、现$7.99终身买断；上线时X仅约50粉丝；以上均为作者自述",
-      "transfer_zh": "同款可搬到国内：面向开发者的小工具（清理 Xcode、Docker、AI 模型缓存），买断制低价，用掘金、V2EX、私信与应用商店引流，黑五式节点促销；AI 可做清理建议与一键脚本。",
-      "agent_score": 3
-    },
-    {
-      "title": "AI Coding Agent and Chat For Sale",
-      "url": "https://www.microns.io/startup-listings/ai-coding-agent-and-chat",
-      "published": "2026-12-02",
-      "platform": "web",
-      "summary_zh": "个人开发者做的 AI 编程助手，面向嫌 Cursor 太复杂的初学者，2026 年 10 月 22 日上线，首个计费月收入约 390 美元、13 位客户。",
-      "evidence": "首个计费月（2026-10-22～11-21）订阅收入约$390；年化约$4,700；13位客户；定价 Pro $19.99、Ultra $39.99、Max $69.99/月；运营成本约$270；零广告获客（以上为挂牌信息）",
-      "transfer_zh": "同款可搬到国内：面向编程初学者的中文 AI 编程助手，订阅收费，用国产大模型 API，抖音/B站教程引流；注意与 Cursor 等工具的差异化。",
-      "agent_score": 3
-    }
-  ],
-  "notes": "首期正式运行：暂存 4 条（Kanika 11-29、Stackr 11-29、Trailback 12-03、SpaceWise 12-01）全部在窗口内保留；周六新鲜搜索新增 2 条（Frontshelf 12-01、Microns AI 编程助手挂牌 12-02）。搜了 X 公开贴文（搜索引擎）、Reddit、Hacker News、Indie Hackers、Product Hunt、YouTube、Substack、Medium。未收录：The AI Receipts / StartupMeridian / mrrlens / productwatch.io（Postiz $503K MRR）等聚合页只有“最后核实”日期、无原帖发布日期，按规则不收；Glitchless（agenticpaycheck 12-03 转述 Banjo Obayomi 的 X 帖）只有首位付费客户、无收入金额，且未追到原帖，不收；HN 上 Solo Launches“12 月 $100+”评论无可核实发布日期，不收；Medium AI Hustle Toolkit 只有上线、无收入数字，不收；Reddit 站内检索无返回，reddit.com 直接读取仍被策略拦截；YouTube Agent200 视频无可核实发布日期。"
+ "schema": "projects-1",
+ "agent": "muse",
+ "checked_at": "2026-12-12T07:57:29Z",
+ "items": [
+  {
+   "title": "His $20 AI App Now Earns $8K a Month",
+   "url": "https://ebizfacts.com/gibb-holt-resalepal-8k-month-ai-resale-app/",
+   "published": "2026-12-05",
+   "platform": "web",
+   "summary_zh": "BYU Gibb Holt 零代码基础，用 AI 花 $20 一天做出二手拍照估价应用 ResalePal，7 个月后 800 付费用户、月入约 $8,000。",
+   "evidence": "月入约$8,000、约800付费用户（均为创始人自述）；首版一天建成、成本$20；本地电视2分钟报道后两周内付费用户从39增至约240；月流失率约30%",
+   "transfer_zh": "同款可搬到国内：拍照识价二手工具，面向闲鱼卖家与收旧货人群，AI 比价+定价建议，按次或订阅收费；可先做单一品类（如球鞋、乐高、老相机），找小红书垂类博主带量。",
+   "agent_score": 4
+  },
+  {
+   "title": "AI paid Mo Alani $11,913 a month in recurring revenue from MimikFlow",
+   "url": "https://aipaidme.com/stories/mimikflow-ai-linkedin-prospecting-mo-alani-11k-mrr/",
+   "published": "2026-12-05",
+   "platform": "web",
+   "summary_zh": "巴黎数据科学家 Mo 一人做的 MimikFlow 用 AI 在 LinkedIn 找客户、写私信、约会议，€49–€167/月，MRR $11,913。",
+   "evidence": "TrustMRR（Stripe，2026-12-05）：MRR $11,913、84个活跃订阅、累计$53,252、近30天$17,138；定价€49/€97/€167每月，14天免卡试用；Indie Hackers月收入2026-04 $1.9k、06 $972、11 $16.7k；创始人自述先手工卖安装服务再做订阅、5月试用转付费20%",
+   "transfer_zh": "同款可搬到国内：先用 n8n 类工具手工帮3–5个客户跑通获客流程收费，再产品化订阅；渠道换邮件/企业微信须守平台规则，AI外发消息先人工审核。",
+   "agent_score": 4
+  },
+  {
+   "title": "How I Got 220+ Customers for My App With No Ads, Just Grok, Claude and Google",
+   "url": "https://medium.com/@6space7/how-i-got-220-customers-for-my-app-with-no-ads-just-grok-claude-and-google-303eaceb3391",
+   "published": "2026-12-07",
+   "platform": "web",
+   "summary_zh": "AutoZoom（$69 买断/$7.99/月），Grok 提示词让 Claude 生成 158 个 SEO 页，零广告获客，收入 $3,440。",
+   "evidence": "累计收入$3,440（TrustMRR验证）、220+客户；定价$69买断或$7.99/月；月收入：2月$4、3月$143、4月$228、5月$410、7月$700、8月$785（峰值）、9月$522、10月$313、11月$80、12月$18；3月14日首单来自谷歌搜索；158个页面（含13个竞品替代页、18个免费小工具）；作者自述8月后因分心他事收入逐月下滑",
+   "transfer_zh": "同款可搬到国内：找国外热门工具的缺口（如仅支持 Mac、无 Windows 版），做平替产品；用国产大模型生成竞品对比、“最好用的 X”类页面与免费小工具，靠百度/微信搜一搜获客，按买断或订阅收费。",
+   "agent_score": 4
+  },
+  {
+   "title": "How a Solo Founder Built a $20K/Month Habit Tracker by Breaking Every Rule",
+   "url": "https://www.startupfinder.co/posts/how-a-solo-founder-built-a-20kmonth-habit-tracker-by-breakin-qlll",
+   "published": "2026-12-07",
+   "platform": "web",
+   "summary_zh": "Edwin 的游戏化习惯追踪应用 Levla，$6/月，RevenueCat 显示 28 天收入约 $19,500，80% 代码由 Claude 协助编写。",
+   "evidence": "月收入约$20,000；RevenueCat 显示 28 天收入约$19,500，80% 以上来自安卓用户；定价$6/月、$50/年、$100 终身；Day 1 留存 33% 升至 57%，试用转化 6.4% 升至 13.5%；Meta 广告约$8,000/月，Day 1 ROAS 1.6–1.7 倍；约 80% 代码由 Claude 协助编写（均为创始人自述）",
+   "transfer_zh": "同款可搬到国内：游戏化打卡应用，面向学生与健身人群，宠物养成+连胜奖励；AI 生成任务与剧情，订阅收费；安卓先行、免费试用拉转化，投流前先在垂类社群冷启动。",
+   "agent_score": 4
+  },
+  {
+   "title": "From $120 to $5K a month in four weeks with an open-source AI app",
+   "url": "https://newsletter.aistartup.co/p/from-120-to-5k-a-month-in-four-weeks-with-an-open-source-ai-app",
+   "published": "2026-12-09",
+   "platform": "web",
+   "summary_zh": "Elie Steinbock 的开源 AI 助手 Rakazo，10 月月入 $120，11 月 25 日达 $5,020/月。",
+   "evidence": "10 月大部分时间月入 $120；10 月 29 日开始正式收费，11 月 25 日达 $5,020/月；Product Hunt 上线时 GitHub 已超 8,400 stars；托管版 $15/月起；以上均为创始人自述与通讯作者转述",
+   "transfer_zh": "同款可搬到国内：大厂封闭产品出新品后一周内出开源平替，靠 GitHub 星标引流，代码免费、托管版收费；面向想自建 AI 助手团队的公司与开发者。",
+   "agent_score": 4
+  },
+  {
+   "title": "How I Built This $45K/month AI Music App",
+   "url": "https://www.youtube.com/watch?v=orF-zpB9eTI",
+   "published": "2026-12-09",
+   "platform": "youtube",
+   "summary_zh": "Berkan Cesur 的 AI 音乐母带工具 Sound Boost，近 30 天收入约 $46,000，MRR 约 $38,000。",
+   "evidence": "近 30 天收入约 $46,000、MRR 约 $38,000、约 250,000 用户、约 3,200 付费用户；前 21 个月收入 $80,000、随后 4 个月 $165,000；免注册试听后转化率 17%、先注册仅 4%（均为创始人自述）",
+   "transfer_zh": "同款可搬到国内：面向独立音乐人与 Suno 用户的 AI 母带/分轨工具，先免注册出效果、下载时再付费；免费小工具（如分轨）做 SEO 引流，订阅 $16/月起。",
+   "agent_score": 4
+  },
+  {
+   "title": "Dataford: $0 ads, 86K interview guides, 41x monthly revenue in 5 months",
+   "url": "https://medium.com/@los8won/dataford-0-ads-86k-interview-guides-41x-monthly-revenue-in-5-months-ef1c254dbe89",
+   "published": "2026-12-10",
+   "platform": "web",
+   "summary_zh": "面试备考平台 Dataford，86,000+ 公司×岗位面试指南做程序化 SEO，零广告，月收入从 $1,109 涨到 $45,622。",
+   "evidence": "TrustMRR 验证：2026 年 4 月月收入 $1,109，9 月 $45,622（5 个月 41.1 倍）；12 月 1 日 MRR $36,632、1,872 个付费订阅；12 月 10 日累计收入 $282,041；定价 $39/月、$99/年、$199 终身；1:1 教练 $109–$569/次，平台抽 25%（均为 TrustMRR 验证与作者核查）",
+   "transfer_zh": "同款可搬到国内：公务员/考研/大厂面试真题库做程序化 SEO，“某公司某岗位面试题”长尾页引流；AI 模拟面试+评分，订阅或终身会员收费；再接 1:1 面试辅导抽成。",
+   "agent_score": 4
+  },
+  {
+   "title": "AI paid off for ex-tattoo artist Simon Turkovič: Stencil AI took $57,558 in the last 30 days",
+   "url": "https://aipaidme.com/stories/tattoo-stencil-app-stencil-ai-simon-turkovic-57558-30-days/",
+   "published": "2026-12-11",
+   "platform": "web",
+   "summary_zh": "前纹身师 Simon 的 Stencil AI 把照片转成可打印纹身转印稿，$14–$69/月，MRR $48,716，靠父子真人短视频获客。",
+   "evidence": "TrustMRR（RevenueCat+Polar，2026-12-11）：近30天收入$57,558、MRR $48,716、1,762个活跃订阅、累计$533,215；定价$14/$29/$69每月；2026年1月收入$15,323、9月$63,690、11月$60,046；创始人自述2026-04至07月广告约$13K、67条Facebook视频破10万播放、最高1.11M；网站列其弟为联合创始人，创始人自称一人运营",
+   "transfer_zh": "同款可搬到国内：找手艺人重复的慢活（纹身转印、美甲图样、刺绣线稿），用现成图像模型出可打印稿，硬付费墙+模糊预览，抖音/小红书发真人实操短视频，订阅收费。",
+   "agent_score": 4
+  },
+  {
+   "title": "Audn.AI Revenue: $45.1k MRR (Verified). How They Built It",
+   "url": "https://theaireceipts.com/case-studies/audn-ai/",
+   "published": "2026-12-10",
+   "platform": "web",
+   "summary_zh": "Ozgur Ozkan 的 Audn.AI，用 AI 红队自动渗透测试客户的 AI 产品，$999/月，12 月 10 日 MRR $45,100。",
+   "evidence": "TrustMRR 验证：MRR $45,100（2026-12-10）、近 30 天收入 $52,446、累计 $169,000、100 个活跃订阅；2026 年 8 月 $14,800、9 月 $20,200、10 月 $53,400、11 月 $53,900；VC 支持、2–5 人团队（创始人提供）",
+   "transfer_zh": "国内可做 AI 应用安全检测服务：帮上线 AI 客服/智能体的企业做提示注入与数据泄露自动化测试，按次或订阅收费；须有真实攻防能力，通用套壳难通过安全评审。",
+   "agent_score": 3
+  },
+  {
+   "title": "How I Made My First $75 With a Little Help From AI",
+   "url": "https://voiceofshay.substack.com/p/how-i-made-my-first-75-with-a-little",
+   "published": "2026-12-05",
+   "platform": "web",
+   "summary_zh": "Shay 在 Reddit 的 Lovable 社区看到求助帖，用 AI 助手帮对方修好 Microsoft Clarity，首单收费 $75。",
+   "evidence": "首单收入$75（作者自述）；客户在 Reddit Lovable 社区求助 Microsoft Clarity 无法使用；作者用 AI 助手排查后远程指导解决；服务名为 Launch Rescue；文末有作者 Skool 社区 Pattern2Products 加入邀请",
+   "transfer_zh": "同款可搬到国内：在 V2EX、掘金、知乎等社区找网站/小程序求助帖，用 AI 排查解决后按次收费；可先做免费答疑积累口碑，再推付费急救服务。",
+   "agent_score": 2
+  }
+ ],
+ "notes": "窗口2026-12-05至2026-12-12。来源：每日监测暂存（X公开贴文经搜索引擎、Reddit、Hacker News、Indie Hackers、Product Hunt、YouTube、Substack、Medium等公开页）合并2026-12-12当日补搜（Indie Hackers、公开网页MRR案例）；补搜无新增合格原帖，新增结果多为每日MRR拉取更新页、聚合页或窗口外旧帖，未收录。X与Reddit原帖经搜索引擎多读不到，未登录、未绕过。共10条。"
 }
