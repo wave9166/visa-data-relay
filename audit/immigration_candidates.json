@@ -1,1 +1,69 @@
-{"checked_at":"2026-12-05T10:52:14Z","items":[{"applies_to":"EB-1/EB-2 通用","evidence":"On Dec. 1, 2026, we changed the filing location for Form I-907, Request for Premium Processing Service. We will provide a 30-day grace period and accept forms postmarked on or before Jan. 4, 2027, that are sent to any prior filing location. USCIS also states: On Dec. 1, 2026, we changed the filing location for Form I-485, Application to Register Permanent Residence or Adjust Status, and for Form I-129, Petition for a Nonimmigrant Worker, with the same Jan. 4, 2027 postmark grace period.","muse_score":3,"published":"2026-12-01","reason":"I-907用于I-140加急处理，I-485用于EB-1A/NIW在美调身份，I-129用于O-1申请；纸质递件寄往旧地址过期可能被退件。","source_type":"official","summary_zh":"USCIS自12月1日起变更11种表格的邮寄地址，含I-485、I-907及O-1用的I-129；寄往旧地址的须在2027年1月4日前盖邮戳。","title":"U.S. Citizenship and Immigration Services Filing Locations and Online Filing Options Updates","type":"other","url":"https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"}],"notes":"窗口2026-11-28至2026-12-05共收1条。未重复收录：12月排期表（11月27日发布）与EB-1A批准率下滑报道（11月27日华盛顿邮报）均已在上周文件收录，本窗口无新发布；窗口内出现的Q4财年批准率预测（如EB-1A约30%）为机构预测、非已公布数据，按铁律不收；USCIS 11月30日新版G-1055费用表只调整EB-5费用，与EB-1A/NIW/O-1无关；DOL PERM拟议规则（11月17日）、取消既往批准遵从拟议规则（10月14日）、取消60天宽限期拟议规则（9月11日）均在窗口外。未发现窗口内新的AAO先例或EB-1A/NIW非先例决定；USCIS审理时间工具今日17:30例行仍被Cloudflare拦截，未读到新数字；2027年1月排期表尚未发布。","schema":"imm-1","window_from":"2026-11-28","window_to":"2026-12-05"}
+{
+  "schema": "imm-1",
+  "checked_at": "2026-12-12T10:52:07Z",
+  "window_from": "2026-12-05",
+  "window_to": "2026-12-12",
+  "items": [
+    {
+      "title": "RAFAEL PONS-PUIG v. DIRECTOR, TEXAS SERVICE CENTER, U.S. CITIZENSHIP AND IMMIGRATION SERVICES, No. 25-11236",
+      "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202511236.pdf",
+      "source_type": "official",
+      "published": "2026-12-11",
+      "type": "other",
+      "applies_to": "EB-1A",
+      "summary_zh": "第十一巡回法院12月11日判EB-1A拒批可诉诸联邦法院且无需先上诉AAO，但维持USCIS两步终局审查合法。",
+      "evidence": "No. 25-11236, Date Filed: 12/11/2026; agency action was final despite failure to administratively appeal; memorandum is an interpretive rule and process consistent with statute and regulation.",
+      "reason": "直接决定EB-1A拒批后的救济路径与满足三项标准后仍须过终局审查的口径。",
+      "muse_score": 5
+    },
+    {
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "source_type": "official",
+      "published": "2026-12-11",
+      "type": "rule",
+      "applies_to": "EB-1/EB-2 通用",
+      "summary_zh": "DOL12月11日发布现行工资终规，2027年2月9日起上调PERM等四档工资分位，覆盖经PERM的EB-2。",
+      "evidence": "Final rule effective February 9, 2027; revises prevailing wages for certain EB-2 and EB-3 via PERM; Level I 17th to 34th, Level IV 67th to 88th percentile.",
+      "reason": "NIW本身免PERM，但该终规改变EB-2 PERM替代路径的工资门槛与路径比较。",
+      "muse_score": 4
+    },
+    {
+      "title": "USCIS Updated Guidance on Address Reporting Requirements",
+      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
+      "source_type": "official",
+      "published": "2026-12-09",
+      "type": "policy",
+      "applies_to": "EB-1/EB-2 通用",
+      "summary_zh": "USCIS12月9日更新地址申报指引，2027年1月8日生效：在美外籍人士搬家须10天内直接报USCIS。",
+      "evidence": "Release Date 12/09/2026; report within 10 days regardless of pending benefit request; USPS notice not recognized; effective Jan. 8, 2027; fine up to $5,000 or imprisonment not more than 30 days.",
+      "reason": "在美EB-1A/NIW/O-1申请人及待决案件均须遵守，漏报可致通知丢失与处罚。",
+      "muse_score": 3
+    },
+    {
+      "title": "O-1 Visa: Is the extraordinary ability visa the new H-1B alternative",
+      "url": "https://americanbazaaronline.com/2026/12/05/o-1-visa-h1b-alternative-extraordinary-ability-493916/",
+      "source_type": "media",
+      "published": "2026-12-05",
+      "type": "processing",
+      "applies_to": "O-1",
+      "summary_zh": "媒体引USCIS数据：O类申请FY2025达33,808份，RFE占比升至FY2026截至6月数据的24.2%。",
+      "evidence": "USCIS received 33,808 O petitions in FY2025 vs 20,674 in FY2021; approvals 29,733 in FY2025; RFE share 19.7% in FY2025 to 24.2% in available FY2026 data through June.",
+      "reason": "显示O-1需求与补件压力变化，供评估O-1路径审理环境。",
+      "muse_score": 3
+    },
+    {
+      "title": "Volume 11 - Travel and Identity Documents",
+      "url": "https://www.uscis.gov/policy-manual/volume-11",
+      "source_type": "official",
+      "published": "2026-12-09",
+      "type": "policy",
+      "applies_to": "EB-1/EB-2 通用",
+      "summary_zh": "USCIS12月9日更新安全证件补发指引，涵盖绿卡、工卡与旅行证件未送达、遗失或信息有误的补发。",
+      "evidence": "Policy Manual update: Secure Travel and Identity Document Replacement, effective December 9, 2026; affected sections 11 USCIS-PM A.1-A.3 and B.2.",
+      "reason": "EB类获批后绿卡/EAD/旅行证件补发规则与费用判断直接相关。",
+      "muse_score": 2
+    }
+  ],
+  "notes": "窗口2026-12-05至2026-12-12。2027年1月排期表在本窗口内未检索到国务院正式发布，12月排期表为窗口外发布，未重复收录。AAO未检索到本窗口内EB-1A/NIW新先例决定。O/P艺人签证延迟的Guardian原文未直接检索到，未引用聚合站。I-140审理时间仅见二手汇总，未以二手数字收录。DOL工资终规不直接适用于免PERM的NIW，已在reason中注明。"
+}
