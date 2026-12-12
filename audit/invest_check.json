@@ -1,1 +1,127 @@
-{"schema": "invcheck-1", "checked_at": "2026-12-05T09:58:04Z", "quotes": [{"symbol": "^GSPC", "as_of_date": "2026-12-04", "value": 7297.07, "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"}, {"symbol": "^IXIC", "as_of_date": "2026-12-04", "value": 24186.78, "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"}, {"symbol": "^DJI", "as_of_date": "2026-12-04", "value": 50760.79, "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"}, {"symbol": "^SOX", "as_of_date": "2026-12-04", "value": 9362.48, "source_url": "https://stockinvest.us/stock/%5ESOX"}, {"symbol": "^VIX", "as_of_date": "2026-12-04", "value": 21.67, "source_url": "https://stockmarketwatch.com/digest/2026-12-04"}, {"symbol": "^N225", "as_of_date": "2026-12-04", "value": 59944.73, "source_url": "https://launchkudos.com/news/global-markets-wrap-december-4-2026"}, {"symbol": "^HSI", "as_of_date": "2026-12-04", "value": 22272.52, "source_url": "https://launchkudos.com/news/global-markets-wrap-december-4-2026"}, {"symbol": "000001.SS", "as_of_date": "2026-12-04", "value": 3618.69, "source_url": "https://launchkudos.com/news/global-markets-wrap-december-4-2026"}, {"symbol": "^TNX", "as_of_date": "2026-12-04", "value": 5.02, "source_url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-04/"}, {"symbol": "GC=F", "as_of_date": "2026-12-04", "value": 3817.0, "source_url": "https://stockmarketwatch.com/digest/2026-12-04"}, {"symbol": "CL=F", "as_of_date": "2026-12-04", "value": 83.06, "source_url": "https://stockmarketwatch.com/digest/2026-12-04"}, {"symbol": "CNY=X", "as_of_date": "2026-12-04", "value": 6.6587, "source_url": "https://www.calculator.nu/currency/cny/usd"}, {"symbol": "GOOGL", "as_of_date": "2026-12-04", "value": 285.39, "source_url": "https://intelwire.uk/briefs/2026-12-04/"}, {"symbol": "TSM", "as_of_date": "2026-12-04", "value": 358.41, "source_url": "https://launchkudos.com/news/global-markets-wrap-december-4-2026"}, {"symbol": "NVDA", "as_of_date": "2026-12-04", "value": 138.81, "source_url": "https://finnhub.io/?q=%22NVDA%22"}, {"symbol": "MSFT", "as_of_date": "2026-12-04", "value": 450.0, "source_url": "https://intelwire.uk/briefs/2026-12-04/"}, {"symbol": "TSLA", "as_of_date": "2026-12-04", "value": 410.65, "source_url": "https://intelwire.uk/briefs/2026-12-04/"}, {"symbol": "META", "as_of_date": "2026-12-04", "value": 625.7, "source_url": "https://intelwire.uk/briefs/2026-12-04/"}, {"symbol": "AMZN", "as_of_date": "2026-12-04", "value": 254.52, "source_url": "https://intelwire.uk/briefs/2026-12-04/"}], "notes": ""}
+{
+  "schema": "invcheck-1",
+  "checked_at": "2026-12-12T09:55:23Z",
+  "quotes": [
+    {
+      "symbol": "^GSPC",
+      "as_of_date": "2026-12-11",
+      "value": 7066.17,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+    },
+    {
+      "symbol": "^IXIC",
+      "as_of_date": "2026-12-11",
+      "value": 23587.96,
+      "source_url": "https://portfolio-terminal.com/markets/nasdaq-composite"
+    },
+    {
+      "symbol": "^DJI",
+      "as_of_date": "2026-12-11",
+      "value": 48993.88,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+    },
+    {
+      "symbol": "^SOX",
+      "as_of_date": "2026-12-11",
+      "value": 9167.84,
+      "source_url": "https://taipeiticker.com/en/2026-12-12.html"
+    },
+    {
+      "symbol": "^VIX",
+      "as_of_date": "2026-12-11",
+      "value": 23.25,
+      "source_url": "https://taipeiticker.com/en/2026-12-12.html"
+    },
+    {
+      "symbol": "^N225",
+      "as_of_date": "2026-12-11",
+      "value": 57564.61,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+    },
+    {
+      "symbol": "^HSI",
+      "as_of_date": "2026-12-11",
+      "value": 22227.41,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+    },
+    {
+      "symbol": "000001.SS",
+      "as_of_date": "2026-12-11",
+      "value": 3629.1,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+    },
+    {
+      "symbol": "^TNX",
+      "as_of_date": "2026-12-11",
+      "value": 4.883,
+      "source_url": "https://dependability.us/articles/afternoon-2026-12-11/"
+    },
+    {
+      "symbol": "GC=F",
+      "as_of_date": "2026-12-11",
+      "value": 3753.4,
+      "source_url": "https://volflash.com/e/9bba4506c7d9289b"
+    },
+    {
+      "symbol": "CL=F",
+      "as_of_date": "2026-12-11",
+      "value": 76.95,
+      "source_url": "https://volflash.com/e/9bba4506c7d9289b"
+    },
+    {
+      "symbol": "CNY=X",
+      "as_of_date": "2026-12-11",
+      "value": 6.6789,
+      "source_url": "https://www.exchangerates.org.uk/USD-CNY-exchange-rate-history.html"
+    },
+    {
+      "symbol": "ANT",
+      "as_of_date": "2026-12-11",
+      "value": 121.64,
+      "source_url": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "symbol": "GOOGL",
+      "as_of_date": "2026-12-11",
+      "value": 268.85,
+      "source_url": "https://finnhub.io/?q=%22GOOGL%22"
+    },
+    {
+      "symbol": "TSM",
+      "as_of_date": "2026-12-11",
+      "value": 330.97,
+      "source_url": "https://finnhub.io/?q=%22TSM%22"
+    },
+    {
+      "symbol": "NVDA",
+      "as_of_date": "2026-12-11",
+      "value": 127.53,
+      "source_url": "https://stockanalysis.com/stocks/nvda/history/"
+    },
+    {
+      "symbol": "MSFT",
+      "as_of_date": "2026-12-11",
+      "value": 439.91,
+      "source_url": "https://finnhub.io/?q=%22MSFT%22"
+    },
+    {
+      "symbol": "TSLA",
+      "as_of_date": "2026-12-11",
+      "value": 349.17,
+      "source_url": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "symbol": "META",
+      "as_of_date": "2026-12-11",
+      "value": 687.34,
+      "source_url": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "symbol": "AMZN",
+      "as_of_date": "2026-12-11",
+      "value": 252.39,
+      "source_url": "https://finnhub.io/?q=%22AMZN%22"
+    }
+  ],
+  "notes": ""
+}
