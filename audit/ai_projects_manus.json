@@ -1,28 +1,28 @@
 {
   "schema": "projects-1",
   "agent": "manus",
-  "checked_at": "2026-12-11T23:10:53Z",
+  "checked_at": "2026-12-18T23:04:50Z",
   "items": [
     {
-      "title": "Underpriced AI：二手商品 AI 估价与上架工具",
-      "url": "https://www.indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I",
-      "published": "2026-12-11",
+      "title": "Aidbase：YouTube 视频推广 AI 客服工具",
+      "url": "https://www.indiehackers.com/post/numbers/a-founder-figures-40-000-youtube-views-were-worth-4k-in-new-mrr-mWOn7vjHMWfv1VvOEmMD",
+      "published": "2026-12-13",
       "platform": "forum",
-      "summary_zh": "Frank Kratzer独自运营 Underpriced AI，为二手商品照片估价并生成上架信息，按扫描额度订阅收费。",
-      "evidence": "Kratzer自述独自经营；约9,900个账户、约350名付费订户、约$4,500 MRR；产品记录40,000+次扫描、1,470笔销售/$76,800；套餐价$9/月（45次扫描）、$15/月、$29/月，另有最高$199/月方案。",
-      "transfer_zh": "面向本地二手卖家，尝试接入合规可用的成交数据，提供图片识别、成交价参考和刊登文案；按查询额度订阅并验证数据授权与付费需求。",
-      "agent_score": 5
+      "summary_zh": "Simon Høiberg用YouTube频道推广AI客服工具Aidbase；文章回顾单条视频首7天约4万观看、109个试用注册。",
+      "evidence": "文章称Høiberg于2024年10月发布推广视频，首7天约40,000次观看、109个试用注册。当时Aidbase试用转付费率约55%，平均月付约$65；Høiberg估算该视频带来约$4,000 MRR。该视频再营销广告支出为$25/天、持续一周，约$175。",
+      "transfer_zh": "面向中文SaaS和电商团队，将客服知识库、订单查询与AI初答接入本地客服系统；以企业订阅收费，先测试答复命中率和人工转接效果。",
+      "agent_score": 4
     },
     {
-      "title": "Orion AI：Claude Code 开发的保险代理 CRM",
-      "url": "https://x.com/makefunai/status/2129860733827477742",
-      "published": "2026-12-07",
-      "platform": "x",
-      "summary_zh": "makedotfun称，Colton Holland用Claude Code开发保险代理CRM Orion AI；转述其7月单月收入$112K、10月售出。",
-      "evidence": "@makefunai 原帖转述 Holland 自述：Orion AI 在 7 月达到 $112,000 单月收入，并于 10 月售出。",
-      "transfer_zh": "面向本地保险代理人，试做线索管理、跟进提醒与客户记录的轻量CRM；用中文语音或文档抽取减少录入，按席位订阅并验证合规与付费需求。",
-      "agent_score": 3
+      "title": "My AskAI：两人自举的 AI 客服代理",
+      "url": "https://www.youtube.com/watch?v=p8Mms9hCe3o",
+      "published": "2026-12-17",
+      "platform": "youtube",
+      "summary_zh": "Henry SaaS视频介绍两人自举的My AskAI AI客服代理；视频标题称MRR为$60K，简介称服务200多家企业。",
+      "evidence": "视频标题写“I Built a $60k MRR SaaS”；简介称Mike Heap与合伙人运营两人自举业务，服务全球200多家企业；简介称功能上线前有50人各付$100，合计$5,000。",
+      "transfer_zh": "为中文企业接入客服工单与知识库，自动处理常见问题并转交复杂工单；按企业订阅收费，先接入本地客服系统并验证客服成本节省。",
+      "agent_score": 4
     }
   ],
-  "notes": "Indie Hackers发布日期为搜索结果展示的2026-12-11元数据；文章正文未重复显示日期。Reddit候选原帖被网络安全拦截，未尝试绕过；YouTube候选页未显示可读发布日期，未投稿。Substack文章转引的Medium原文日期为2025-12-24，超出期限。Facebook未监测，按授权范围不登录或抓取。"
+  "notes": "Aidbase文章日期以搜索结果展示的发布元数据为准（2026-12-13）；正文回顾的是2024年营销案例。Reddit候选未显示可读发布日期，未投稿；Hacker News与Product Hunt可读候选均超出7天窗口；X与Substack未发现合格候选。未遇需登录或绕过限制的来源；Facebook未监测，遵守授权范围。"
 }
