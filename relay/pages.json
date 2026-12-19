@@ -1,317 +1,227 @@
 {
   "schema": "pages-1",
-  "checked_at": "2026-12-12T11:26:49Z",
+  "checked_at": "2026-12-19T11:14:44Z",
   "items": [
     {
-      "title": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+      "title": "Requirements for Proof of Purchase",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1393686689335061&from=new-and-updated&role=1&identity=1",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-11",
-      "page": "USTR",
-      "summary_zh": "USTR认定墨西哥制造领域结构性产能过剩做法不合理、可依301条采取行动，将另行提议应对措施",
-      "evidence": "认定墨西哥相关做法不合理且负担或限制美国商业，依《贸易法》第301(b)条可采取行动；应对措施将在未来日期提议，新闻稿未公布税率"
-    },
-    {
-      "title": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-11",
-      "page": "USTR",
-      "summary_zh": "格里尔在《金融时报》撰文称结构性产能过剩扭曲全球贸易，美国拟对主要贸易伙伴定向加征关税",
-      "evidence": "文中称中国控制全球电池产量86%、太阳能产品80%以上、电动车75%、铝61%、钢52%；定向关税已提议，未公布新税率"
-    },
-    {
-      "title": "Customer Order Shipping Requirements",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-11",
+      "published": "2026-12-19",
       "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新客户订单运输要求",
+      "summary_zh": "TikTok Shop更新采购证明要求，卖家须提供可核验的采购证明，平台可要求补充文件并与供应商核验。",
       "evidence": null
     },
     {
-      "title": "CSMS # 70652318 - Flexibility for Initial Implementation of the Interim Final Rule (IFR) for Heightened Requirements for Foreign Importers of Record",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
+      "title": "Originality Protection Program",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=5459556890052373&from=new-and-updated&role=1&identity=1",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-11",
+      "published": "2026-12-18",
+      "page": "TikTok Shop",
+      "summary_zh": "TikTok Shop更新原创保护计划，符合条件且主图为平台首次发布的新品可获原创保护。",
+      "evidence": "保护期1年；未授权同款可能被拦截或召回"
+    },
+    {
+      "title": "CSMS # 70709133 - December 24, 2026 CBP Holiday for Payments",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436ef8d",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-18",
       "page": "CSMS",
-      "summary_zh": "CBP宣布外国进口商记录人新规初期实施弹性：ACE警告代替拒单至2027年5月5日",
-      "evidence": "规则2027年1月5日生效；分阶段执法期ACE发警告不拒单，至2027年5月5日；过渡期外国IOR可用CTPAT认证或验证的持牌报关行"
+      "summary_zh": "CBP通知12月24日为联邦假日，原定该日打印的报关单付款期限顺延。",
+      "evidence": "2026-12-24为联邦假日；付款不迟于2026-12-28"
     },
     {
-      "title": "Policy Pulse (November 2026)",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-10",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop发布2026年11月Policy Pulse政策更新汇总",
-      "evidence": null
-    },
-    {
-      "title": "DHS Terminates Temporary Protected Status for Lebanon",
-      "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon",
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
       "category": "imm",
       "source_type": "official",
-      "published": "2026-12-10",
+      "published": "2026-12-17",
       "page": "USCIS Newsroom",
-      "summary_zh": "DHS宣布终止黎巴嫩临时保护身份（TPS），联邦公报通知发布60天后终止",
-      "evidence": "黎巴嫩TPS于2024年11月27日首次指定；终止于联邦公报通知发布60天后生效"
+      "summary_zh": "USCIS发布新版N-400入籍申请表，新增收集社交媒体用户名等审查信息。",
+      "evidence": "2027-01-19起仅接受01/30/26版Form N-400"
     },
     {
-      "title": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security",
-      "url": "https://www.uscis.gov/newsroom/all-news",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-12-10",
-      "page": "USCIS Newsroom",
-      "summary_zh": "DHS自2026年12月11日起终止哥伦比亚、古巴等7国国民的家庭团聚假释（FRP）",
-      "evidence": "Effective Dec. 11, 2026; terminate Family Reunification Parole for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras"
-    },
-    {
-      "title": "CSMS # 70641518 - Information: Quota Bulletin 27-208 2027 Cheddar Cheese",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/435e76e",
+      "title": "Anti-Counterfeit Policy",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837896666023682&from=new-and-updated&role=1&identity=1",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-10",
-      "page": "CSMS",
-      "summary_zh": "CBP发布2027年配额公告QB 27-208切达奶酪：配额期2027年全年，2027年1月4日开放",
-      "evidence": "Quota period January 1, 2027 through December 31, 2027; opening date Monday, January 4, 2027; HTSUS Chapter 4, AUSN 18"
-    },
-    {
-      "title": "Understanding Connected Account Risks: Best Practices and Appeal FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
+      "published": "2026-12-17",
       "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新关联账户风险说明与申诉问答",
+      "summary_zh": "TikTok Shop更新防假冒政策，禁止销售和推广假冒商品，适用于卖家、创作者等主体。",
       "evidence": null
     },
     {
-      "title": "USCIS Updated Guidance on Address Reporting Requirements",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "USCIS Newsroom",
-      "summary_zh": "USCIS更新地址报告指引：变更地址须10天内直接向USCIS报告，2027年1月8日生效",
-      "evidence": "须在地址变更10天内报告；在美停留30天以上（含免签访客）须报告；违规最高罚款5,000美元或监禁30天；指引2027年1月8日生效"
-    },
-    {
-      "title": "Secure Travel and Identity Document Replacement",
-      "url": "https://www.uscis.gov/outreach/feedback-opportunities/policy-manual-feedback/policy-manual-feedback",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "USCIS Policy Manual Updates",
-      "summary_zh": "USCIS政策手册更新安全旅行与身份文件补发指引，2026年12月9日生效",
-      "evidence": "反馈期2026年12月9日至12月23日（延长至2027年1月6日）；政策生效日2026年12月9日；涉及政策手册第11卷"
-    },
-    {
-      "title": "Product Quality: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
+      "title": "Beginner's Guide: What's the difference between business types?",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=244670358554411&from=new-and-updated&role=1&identity=1",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-09",
+      "published": "2026-12-17",
       "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新产品质量最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Holiday Haul Best Practices",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新假日大促最佳实践",
-      "evidence": null
-    },
-    {
-      "title": "Guide to FCC Compliance for RF Emitting Devices",
-      "url": "https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=4574864105113362",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新射频设备FCC合规指南，新型外国先进机器人与联网逆变器不得上架",
-      "evidence": "2026年7月28日FCC更新后，新型外国制造先进机器人与联网电源逆变器无新FCC授权资格、不得在美上架；此前已授权型号不受影响"
-    },
-    {
-      "title": "Change of Address Requirements for Aliens in the United States",
-      "url": "https://www.uscis.gov/outreach/feedback-opportunities/policy-manual-feedback/policy-manual-feedback",
-      "category": "imm",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "USCIS Policy Manual Updates",
-      "summary_zh": "USCIS政策手册更新在美外国人地址变更要求，2027年1月8日生效",
-      "evidence": "反馈期2026年12月9日至12月23日（延长至2027年1月6日）；政策生效日2027年1月8日"
-    },
-    {
-      "title": "Category-Specific Product Safety Guide",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新分品类产品安全指南",
-      "evidence": null
-    },
-    {
-      "title": "Best Practices for Order Fulfillment",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新订单履约最佳实践",
-      "evidence": null
-    },
-    {
-      "title": "After-Sales Handling Time: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?identity=1&role=seller&from=new-and-updated",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-09",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新售后处理时限最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Valid Tracking Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新有效跟踪率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Seller-Fault Cancellation Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新卖家责任取消率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "Federal Register",
-      "summary_zh": "BIS公布多晶硅232关税在岸生产协议申请程序，获批企业进口多晶硅产品可享0%税率",
-      "evidence": "2026年12月8日起可提交申请；获批在岸协议企业进口多晶硅产品适用0%关税；依据第11052号公告（2026年8月6日），232税2026年12月4日生效"
-    },
-    {
-      "title": "On-Time Delivery Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新准时送达率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Non-Buyer Fault Return & Refund Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新非买家责任退货退款率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Late Dispatch Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新迟发率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "24-Hour Response Rate: Best Practices and FAQs",
-      "url": "https://seller-us.tiktok.com/university/new-policies?page=2",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-08",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop更新24小时回复率最佳实践与问答",
-      "evidence": null
-    },
-    {
-      "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-07",
-      "page": "Federal Register",
-      "summary_zh": "商务部澄清多晶硅232关税的HTS税号，并排除其与301附加税叠加",
-      "evidence": "澄清2026年12月4日美东0:01起适用于入境消费的多晶硅及衍生品；受第11052号公告附加税产品排除于2026年7月24日301附加税之外"
-    },
-    {
-      "title": "CSMS # 70614528 - REMINDER: Upcoming Implementation of the Interim Final Rule on Heightened Requirements for Foreign Importers of Record",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4357e00",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-07",
-      "page": "CSMS",
-      "summary_zh": "CBP提醒外国进口商记录人加强要求2027年1月5日生效，须CTPAT验证或用CTPAT验证报关行",
-      "evidence": "2027年1月5日生效（91 FR 69977，2026年11月6日）；不符条件的报关单可被拒绝；报关行须不迟于2027年5月6日全面合规"
-    },
-    {
-      "title": "CSMS # 70610242 - Information: Quota Bulletin 27-105 2027 CAFTA-DR Textile Cumulation Goods",
-      "url": "https://www.cbp.gov/trade/quota/bulletins/qb-27-105-2027",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-07",
-      "page": "CSMS",
-      "summary_zh": "CBP发布2027年配额公告QB 27-105 CAFTA-DR纺织累积货物，2027年1月4日开放",
-      "evidence": "Quota period January 1, 2027-December 31, 2027; opening January 4, 2027; overall limit 100,000,000 SME; HTSUS Chapter 62, Chapter 98 Subchapter XXII U.S. Note 21"
+      "summary_zh": "TikTok Shop更新美国新卖家主体类型指南，说明个人、个体户与公司等主体差异。",
+      "evidence": "须年满18岁、美国居住并持有效美国政府证件；同一证件最多注册5个账户"
     },
     {
       "title": "Prohibited Products Policy",
       "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1399532709988097&from=new-and-updated&role=1&identity=1",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-05",
+      "published": "2026-12-17",
       "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop禁售品政策更新：燃油系统与三元催化器清洁剂、排放控制失效装置等列为禁售",
-      "evidence": "Fuel system and catalytic converter cleaners列为禁售；DPF、SCR/DEF、EGR、三元催化器等排放控制删除/旁通产品禁售；违规可导致下架、扣分或丧失销售权限"
-    },
-    {
-      "title": "How to Handle a Return & Refund Request",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4110375504234258&from=new-and-updated&role=1&identity=1",
-      "category": "biz",
-      "source_type": "official",
-      "published": "2026-12-05",
-      "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop退货与退款请求处理指南更新",
+      "summary_zh": "TikTok Shop更新禁售商品政策，列明危险品、非法商品、召回商品等禁售类别及合规要求。",
       "evidence": null
     },
     {
-      "title": "How Refund without Return Works",
-      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=4242075890206516&from=new-and-updated&role=1&identity=1",
+      "title": "CSMS # 70701108 - Information: Quota Bulletin 27-104 2027 CAFTA-DR Agricultural Quotas",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436d034",
       "category": "biz",
       "source_type": "official",
-      "published": "2026-12-05",
+      "published": "2026-12-17",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年CAFTA-DR农产品关税配额公告27-104。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04；HTSUS第98章第二十二分章美国注释24、25"
+    },
+    {
+      "title": "CAMS # 70701071 - Information: Quota Bulletin 27-508 2027 United Kingdom Automobile Quarter 1 and Quarter 2 Tariff Rate Quota",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436d00f",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-17",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年英国汽车第一、二季度关税配额公告27-508。",
+      "evidence": "配额期2027-01-01至2027-03-31、2027-04-01至2027-06-30；开放日2027-01-04、2027-04-01"
+    },
+    {
+      "title": "DHS Terminates Temporary Protected Status for Sudan",
+      "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+      "category": "imm",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "USCIS Newsroom",
+      "summary_zh": "DHS发布联邦公报通知，终止苏丹临时保护身份（TPS）指定。",
+      "evidence": "2027-02-16生效，即联邦公报通知发布后60天"
+    },
+    {
+      "title": "Over-the-Counter (OTC) Medications Requirements",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=7670153270281998&from=new-and-updated&role=1&identity=1",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
       "page": "TikTok Shop",
-      "summary_zh": "TikTok Shop无退货退款机制说明更新",
-      "evidence": null
+      "summary_zh": "TikTok Shop更新OTC药品要求，相关药品须符合FDA与州法，幼儿用品仅限受邀卖家。",
+      "evidence": "2–3岁幼儿用品属高风险、仅限受邀卖家"
+    },
+    {
+      "title": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/html/2026-25558.htm",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "Federal Register",
+      "summary_zh": "USTR在联邦公报发布对墨西哥产能过剩301调查的裁定，认定其做法可依301条采取行动。",
+      "evidence": "91 FR 83074；裁定日期2026-12-11；未提出税率"
+    },
+    {
+      "title": "CSMS # 70689963 - Information: Quota Bulletin 27-106 2027 Peru Trade Promotion Agreement (TPA)",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a4ab",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年秘鲁贸易促进协定配额公告27-106。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
+    },
+    {
+      "title": "CSMS # 70690087 - Information: Quota Bulletin 27-111 2027 USMCA Textiles TPL Mexico",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a527",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年USMCA墨西哥纺织品关税优惠水平配额公告27-111。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04；HTSUS第98章第23分章"
+    },
+    {
+      "title": "CSMS # 70690343 - Information: Quota Bulletin 27-109 2027 Chile FTA",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a627",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年智利自贸协定配额公告27-109，涉及棉与化纤织物及服装。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
+    },
+    {
+      "title": "CAMS # 70690551 -Information: Quota Bulletin 27-505 2027 Korea Free Trade Agreement (KORUS FTA) Tobacco",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a6f7",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-16",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年美韩自贸协定烟草配额公告27-505。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
+    },
+    {
+      "title": "Notification of Availability and Request for Comment: Revision to the Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards",
+      "url": "https://www.cpsc.gov/regulations-laws--standards/federal-register-notices",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-15",
+      "page": "CPSC",
+      "summary_zh": "CPSC就非全尺寸婴儿床与游戏围栏自愿标准修订发布可得性通知并征求意见。",
+      "evidence": "91 FR 82718；案号CPSC-2024-0034"
+    },
+    {
+      "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
+      "url": "https://www.cpsc.gov/regulations-laws--standards/federal-register-notices",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-14",
+      "page": "CPSC",
+      "summary_zh": "CPSC就摇篮与婴儿摇床自愿标准修订发布可得性通知并征求意见。",
+      "evidence": "91 FR 82165；案号CPSC-2010-0028"
+    },
+    {
+      "title": "CSMS # 70669049 - Information: Quota Bulletin 27-113 USMCA Agriculture Canada",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43652f9",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-14",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年USMCA加拿大农产品配额公告27-113。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
+    },
+    {
+      "title": "CSMS # 70669374 - Information: Quota Bulletin 27-112 2027 USMCA Textile TPL Canada",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436543e",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-14",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年USMCA加拿大纺织品关税优惠水平配额公告27-112。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04；HTSUS第98章第23分章"
+    },
+    {
+      "title": "CSMS # 70669465 - Information: Quota Bulletin 27-107 2027 Colombia Trade Promotion Agreement (TPA)",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4365499",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-14",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年哥伦比亚贸易促进协定配额公告27-107。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
+    },
+    {
+      "title": "CSMS # 70669566 - Information: Quota Bulletin 27-108 2027 Panama Trade Promotion Agreement (PATPA)",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43654fe",
+      "category": "biz",
+      "source_type": "official",
+      "published": "2026-12-14",
+      "page": "CSMS",
+      "summary_zh": "CBP发布2027年巴拿马贸易促进协定农产品配额公告27-108。",
+      "evidence": "配额期2027-01-01至2027-12-31；开放日2027-01-04"
     }
   ],
-  "notes": "窗口2026-12-05至2026-12-12。亚马逊卖家博客窗口内仅12月9日一篇自有品牌指南（What is private label），不涉卖家政策/资质/合规/禁售类别，未收录；其前一篇为11月19日。国务院签证公告最新仍为2026年12月表，Upcoming显示Coming Soon，2027年1月表未发布。CPSC新闻稿最新为12月3日，窗口内无eFiling/儿童产品证书/强制标准条目；窗口内15条均为12月10日召回，按规则不收。CSMS窗口内共8条，收录4条（外国IOR弹性与提醒、QB 27-208、QB 27-105）；其余4条为ACE维护窗口3条与报关行考试日期变更，未收录。USTR窗口内新闻稿另有12月10日USMCA快速反应劳工机制、12月7日参访企业两篇，不在301/排除/中美安排范围内，未收录。联邦公报按四关键词与USTR/商务部/BIS/CBP筛选，范围内2份已收录（多晶硅HTS澄清、在岸协议程序）；CBP抗议裁定与BIS叙利亚许可修订仅命中exclusion一词、不属301/232/HTS/排除程序，未收录。TikTok Shop政策列表窗口内18条已收录（课程文章类24条不属政策中心公告，未收录）；列表卡片无逐条链接，除已核实条目外url填政策列表页，正文细节未逐条提取、证据为null；12月5日3条与上轮窗口边界重叠。USCIS官网在实浏览器中被Akamai拦截（Access Denied），本轮条目据USCIS官方页面文本核实收录5条；窗口内是否还有其他条目无法在官网列表页完整枚举。"
+  "notes": "窗口2026-12-12至2026-12-19。亚马逊卖家博客窗口内无新文章（Announcements最新为2026-11-19，全站最新为2026-12-09），无政策/资质/合规/禁售类条目。国务院签证公告最新仍为2026年12月表，2027年1月表未发布。USCIS政策手册更新页最新为2026-12-09两条，窗口内无新更新。USTR窗口内新闻稿为12月14日美印协定、12月16日哥伦比亚框架、G20与WTO三篇，不在301/排除延期/中美安排范围内，未收录；墨西哥301裁定新闻稿已于上轮按12月11日收录，本轮收录其12月16日联邦公报版。联邦公报按USTR/商务部BIS/CBP与四关键词筛选，范围内仅墨西哥301裁定1份；12月17日商务部ITA出口贸易证书通知不属301/232/HTS/排除程序，未收录。CPSC窗口内召回与警告类不收，12月18日信息收集通知不属eFiling/儿童产品证书/安全标准，未收录；两条自愿标准修订通知按安全标准修订收录。CSMS窗口内ACE维护、报告部署等系统通知未收录；本轮CSMS条目均经CBP官方govdelivery投递页逐条核实标题与内容（实浏览器列表页标题与官方投递页不一致，未采用），窗口内或有未被检索到的CSMS条目。TikTok Shop政策列表窗口内6条已收录。"
 }
