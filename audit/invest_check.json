@@ -1,126 +1,126 @@
 {
   "schema": "invcheck-1",
-  "checked_at": "2026-12-12T09:55:23Z",
+  "checked_at": "2026-12-19T09:55:53Z",
   "quotes": [
     {
       "symbol": "^GSPC",
-      "as_of_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+      "as_of_date": "2026-12-18",
+      "value": 7301.33,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
     },
     {
       "symbol": "^IXIC",
-      "as_of_date": "2026-12-11",
-      "value": 23587.96,
-      "source_url": "https://portfolio-terminal.com/markets/nasdaq-composite"
+      "as_of_date": "2026-12-18",
+      "value": 24888.18,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
     },
     {
       "symbol": "^DJI",
-      "as_of_date": "2026-12-11",
-      "value": 48993.88,
-      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+      "as_of_date": "2026-12-18",
+      "value": 49574.63,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
     },
     {
       "symbol": "^SOX",
-      "as_of_date": "2026-12-11",
-      "value": 9167.84,
-      "source_url": "https://taipeiticker.com/en/2026-12-12.html"
+      "as_of_date": "2026-12-18",
+      "value": 10194.41,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
     },
     {
       "symbol": "^VIX",
-      "as_of_date": "2026-12-11",
-      "value": 23.25,
-      "source_url": "https://taipeiticker.com/en/2026-12-12.html"
+      "as_of_date": "2026-12-18",
+      "value": 17.39,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
     },
     {
       "symbol": "^N225",
-      "as_of_date": "2026-12-11",
-      "value": 57564.61,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+      "as_of_date": "2026-12-18",
+      "value": 60482.35,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
     },
     {
       "symbol": "^HSI",
-      "as_of_date": "2026-12-11",
-      "value": 22227.41,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+      "as_of_date": "2026-12-18",
+      "value": 22006.64,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
     },
     {
       "symbol": "000001.SS",
-      "as_of_date": "2026-12-11",
-      "value": 3629.1,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
+      "as_of_date": "2026-12-18",
+      "value": 3619.74,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
     },
     {
       "symbol": "^TNX",
-      "as_of_date": "2026-12-11",
-      "value": 4.883,
-      "source_url": "https://dependability.us/articles/afternoon-2026-12-11/"
+      "as_of_date": "2026-12-18",
+      "value": 4.979,
+      "source_url": "https://dependability.us/articles/afternoon-2026-12-18/"
     },
     {
       "symbol": "GC=F",
-      "as_of_date": "2026-12-11",
-      "value": 3753.4,
-      "source_url": "https://volflash.com/e/9bba4506c7d9289b"
+      "as_of_date": "2026-12-18",
+      "value": 3675.1,
+      "source_url": "https://tapeboard.com/blog/market-pulse-2026-12-18"
     },
     {
       "symbol": "CL=F",
-      "as_of_date": "2026-12-11",
-      "value": 76.95,
-      "source_url": "https://volflash.com/e/9bba4506c7d9289b"
+      "as_of_date": "2026-12-18",
+      "value": 81.05,
+      "source_url": "https://tapeboard.com/blog/market-pulse-2026-12-18"
     },
     {
       "symbol": "CNY=X",
-      "as_of_date": "2026-12-11",
-      "value": 6.6789,
+      "as_of_date": "2026-12-18",
+      "value": 6.7056,
       "source_url": "https://www.exchangerates.org.uk/USD-CNY-exchange-rate-history.html"
     },
     {
       "symbol": "ANT",
-      "as_of_date": "2026-12-11",
-      "value": 121.64,
+      "as_of_date": "2026-12-18",
+      "value": 155.07,
       "source_url": "https://finnhub.io/?q=%22ANT%22"
     },
     {
       "symbol": "GOOGL",
-      "as_of_date": "2026-12-11",
-      "value": 268.85,
-      "source_url": "https://finnhub.io/?q=%22GOOGL%22"
+      "as_of_date": "2026-12-18",
+      "value": 282.49,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "TSM",
-      "as_of_date": "2026-12-11",
-      "value": 330.97,
-      "source_url": "https://finnhub.io/?q=%22TSM%22"
+      "as_of_date": "2026-12-18",
+      "value": 355.06,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "NVDA",
-      "as_of_date": "2026-12-11",
-      "value": 127.53,
-      "source_url": "https://stockanalysis.com/stocks/nvda/history/"
+      "as_of_date": "2026-12-18",
+      "value": 141.22,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "MSFT",
-      "as_of_date": "2026-12-11",
-      "value": 439.91,
-      "source_url": "https://finnhub.io/?q=%22MSFT%22"
+      "as_of_date": "2026-12-18",
+      "value": 452.15,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "TSLA",
-      "as_of_date": "2026-12-11",
-      "value": 349.17,
-      "source_url": "https://finnhub.io/?q=%22TSLA%22"
+      "as_of_date": "2026-12-18",
+      "value": 393.33,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "META",
-      "as_of_date": "2026-12-11",
-      "value": 687.34,
-      "source_url": "https://finnhub.io/?q=%22META%22"
+      "as_of_date": "2026-12-18",
+      "value": 712.46,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     },
     {
       "symbol": "AMZN",
-      "as_of_date": "2026-12-11",
-      "value": 252.39,
-      "source_url": "https://finnhub.io/?q=%22AMZN%22"
+      "as_of_date": "2026-12-18",
+      "value": 264.38,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
     }
   ],
   "notes": ""
