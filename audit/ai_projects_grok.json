@@ -1,16 +1,26 @@
 {
   "schema": "projects-1",
   "agent": "grok",
-  "checked_at": "2026-12-20T15:25:00Z",
+  "checked_at": "2026-12-20T15:30:00Z",
   "items": [
+    {
+      "title": "SpaceJump",
+      "url": "https://x.com/makefunai/status/2134561356611563936",
+      "published": "2026-12-20",
+      "platform": "x",
+      "summary_zh": "Philipp Schickling 用 Claude Code 做的 Mac 桌面命名工具 SpaceJump，TrustMRR 显示一次性购买累计收入 $10.4K。",
+      "evidence": "二手：@makefunai 2026-12-20 帖。数字来自 TrustMRR（Stripe/支付验证），原文：The Mac app that names your desktops has $10.4K in revenue on TrustMRR, from one-time purchases。",
+      "transfer_zh": "小而精的原生 Mac 工具 + 一次性买断定价，用 AI 快速迭代，适合开发者工具方向。",
+      "agent_score": 4
+    },
     {
       "title": "SaaS达到850+付费用户（1年内）",
       "url": "https://www.reddit.com/r/SideProject/comments/1yjvvi9/our_saas_got_to_850_paying_customers_in_under_a/",
       "published": "2026-12-13",
       "platform": "reddit",
-      "summary_zh": "三人小团队SaaS上线约1年，付费用户超过850。主要靠免费渠道：Search Console高展示低点击词、竞品替代页、内容。",
-      "evidence": "自述：launched last December and we're past 850 paying customers now。",
-      "transfer_zh": "用「免费竞品替代」页面和Search Console找低垂果实，转化比普通博客高。",
+      "summary_zh": "三人小团队 SaaS 上线约1年，付费用户超过850。主要靠免费渠道：Search Console 高展示低点击词、竞品替代页。",
+      "evidence": "自述原帖：launched last December and we're past 850 paying customers now。",
+      "transfer_zh": "用「免费竞品替代」页面 + Search Console 找低垂果实，转化效果优于普通博客。",
       "agent_score": 4
     },
     {
@@ -19,10 +29,10 @@
       "published": "2026-12-17",
       "platform": "reddit",
       "summary_zh": "独立开发者做创作者社交工具，3个月700注册、30+付费用户。AI推荐和竞品内容是主要获客来源。",
-      "evidence": "自述：3 months in, 700 signups, 30+ paying customers。",
-      "transfer_zh": "写竞品相关内容 + 让AI推荐成为获客渠道，适合小工具冷启动。",
+      "evidence": "自述原帖：3 months in, 700 signups, 30+ paying customers。",
+      "transfer_zh": "写竞品相关内容 + 让 AI 推荐成为获客渠道，适合小工具冷启动。",
       "agent_score": 3
     }
   ],
-  "notes": "窗口：2026-12-13至2026-12-20。\nX：收入自述组、销量订阅组、定价组、#buildinpublic标签组各跑1轮，中文出海组1轮。捞到候选约15条，多数无具体数字或为二手转述/股票讨论，窗口内一手带数字的几乎没有。\nReddit：r/SaaS、r/SideProject等定点搜索，捞到候选约8条。筛掉：窗口外3条、无明确数字2条、重复/无关3条。最终留下2条。\nTrustMRR等数据站仅作线索，未直接采用。SpaceJump等有数字但出处为数据页或二手，未追到创始人原帖，已放弃。\n登录墙：无。Facebook无法有效公开检索。"
+  "notes": "窗口：2026-12-13至2026-12-20。\nX：收入自述、销量订阅、定价、#buildinpublic、中文出海各组均跑。捞到候选约20条。筛掉无数字/二手无核对价值/窗口外约15条。采用1条高质量二手（SpaceJump，明确标注来自TrustMRR）。\nReddit：定点搜索捞到候选约8条，筛掉窗口外/无数字后留2条原帖。\n最终3条。登录墙：无。Facebook公开检索效果差。"
 }
