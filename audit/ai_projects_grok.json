@@ -1,48 +1,48 @@
 {
   "schema": "projects-1",
   "agent": "grok",
-  "checked_at": "2026-12-02T17:00:00Z",
+  "checked_at": "2026-12-20T14:50:00Z",
   "items": [
     {
-      "title": "Solo dev AI-built Slotbound game: $1.33M gross first week on Steam",
-      "url": "https://ludo.ai/blog/how-slotbound-was-made-ai-tools",
-      "published": "2026-11-25",
+      "title": "Morphy: solo desktop canvas for coding agents reaches ~$1.5k MRR in 2 months",
+      "url": "https://trustmrr.com/startup/morphy",
+      "published": "2026-12-20",
       "platform": "web",
-      "summary_zh": "韩国独立开发者Min Kim（Optima Arch）用AI几乎写完全部代码，开发老虎机召唤军队的roguelite游戏Slotbound，Steam首周售出超20万份，毛收入133万美元。",
-      "evidence": "Steam数据与开发者分享：首周200,000+ copies，$1,332,409 gross revenue；demo阶段已超10万wishlist。",
-      "transfer_zh": "用Claude/Cursor等AI工具快速做类似简单机制+随机组合的独立游戏或小工具，Steam/itch发布，中文市场可做本地化或仿制玩法。",
+      "summary_zh": "比利时独立开发者Casper Apers做的桌面端多Agent画布（Claude Code/Codex等并排运行），用户自带模型费用。Stripe验证约$1,513 MRR，143订阅，全期收入约$3.6k。",
+      "evidence": "TrustMRR Stripe验证：Current MRR $1,513；Last 30 days $2,401；All-time $3,599；143 active subscriptions（数据同步至2026-12-20）。",
+      "transfer_zh": "做开发者工具类桌面App，免费基础版+Pro解锁多Agent，用户自付模型成本，低边际成本可快速验证。",
       "agent_score": 5
     },
     {
-      "title": "Vibe-coded LinkedIn automation SaaS: ~$11K in 8 months, ~50 users",
-      "url": "https://www.reddit.com/r/StartupSoloFounder/comments/1y5vv6m/i_quit_my_job_to_vibe_code_a_linkedin_automation/",
-      "published": "2026-11-26",
+      "title": "SelfScale: AI social growth agents add $8,974 new MRR in first 14 days",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ygzlia/i_added_8974_in_new_mrr_in_the_first_14_days/",
+      "published": "2026-12-09",
       "platform": "reddit",
-      "summary_zh": "创始人用AI工具从零开发更安全的LinkedIn自动化SaaS（找高意向线索并发送连接+跟进），8个月约50活跃用户，累计收入约1.1万美元。",
-      "evidence": "自述：$11k in 8 months，almost 50 active users。",
-      "transfer_zh": "用AI快速做垂直销售自动化工具（LinkedIn/微信/小红书等），卖给B2B销售或代理，中文版可针对国内平台合规场景。",
+      "summary_zh": "三人团队做的AI社媒增长代理（自动生产并发布内容），上线前14天新增$8,974 MRR。创始人有30万+粉丝基础，靠大师课+内容嵌入+黑五折扣转化。",
+      "evidence": "自述：In the first 14 days since launch, it added $8,974 in new MRR (new subscriptions, before cancellations)。",
+      "transfer_zh": "有受众的创作者可做“AI内容团队”SaaS，用免费课程和内容内嵌产品引导转化，年付折扣锁客。",
       "agent_score": 4
     },
     {
-      "title": "Building AI agents for hotels: up to €3,600/month",
-      "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1y57jkf/how_i_made_3600month_building_ai_agents_for_hotels/",
-      "published": "2026-11-25",
+      "title": "MimikFlow: Claude-built LinkedIn prospecting tool at $11k MRR, $50k total",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yec0on/50k_in_revenue_0_on_ads_claude_wrote_the_thing/",
+      "published": "2026-12-06",
       "platform": "reddit",
-      "summary_zh": "25岁自学者为德国酒店软件公司客户开发AI邮件预订处理agent，处理预订邮件提取日期房间等信息，月收入最高达3600欧元。",
-      "evidence": "自述：earned me up to €3,600 per month。",
-      "transfer_zh": "用AI agent针对酒店/民宿/餐饮预订邮件或客服场景做定制自动化，按项目或月费卖给国内中小酒店/OTA。",
+      "summary_zh": "AI工程师用Claude Code把n8n工作流变成产品，做LinkedIn B2B线索挖掘+自动跟进，TrustMRR显示$11k MRR、83订阅、累计超$50k，零广告。",
+      "evidence": "自述：TrustMRR shows $11k MRR, 83 paying subscriptions and a bit over $50k in total revenue since march. $0 spent on ads。",
+      "transfer_zh": "把已验证的销售自动化工作流产品化，先自用再卖给同类B2B用户，零广告依赖产品自身获客。",
       "agent_score": 4
     },
     {
-      "title": "52 AI businesses in 26 weeks: $116 total revenue so far",
-      "url": "https://www.reddit.com/r/Solopreneur/comments/1yaauzt/halfway_through_building_52_businesses_in_52/",
-      "published": "2026-12-01",
+      "title": "On-device AI reading app: 250 subs, $1,166 MRR after 5 months",
+      "url": "https://www.reddit.com/r/AppBusiness/comments/1ycolix/5_months_in_250_active_subscriptions_1166_mrr/",
+      "published": "2026-12-04",
       "platform": "reddit",
-      "summary_zh": "营销代理创始人用AI每周做一个小项目，26周完成26个，累计收入116.36美元（主要来自Amazon联盟礼品站、Claude技能售卖和一本书）。",
-      "evidence": "自述：26 shipped，$116.36 total（gift finder $64.81，Claude skill $29，book 1 copy）。",
-      "transfer_zh": "用AI批量做微工具/模板/联盟站并快速上线测试，适合低成本验证信息差产品。",
+      "summary_zh": "iOS本地AI朗读App（电子书/PDF离线朗读），5个月达250活跃订阅、$1,166 MRR。因模型跑在设备上无无边际推理成本，可做低价无限用量订阅。",
+      "evidence": "自述：250 active subscriptions，$1,166 MRR，$3,499 in revenue over the last 28 days。",
+      "transfer_zh": "用端侧模型做离线工具，消除推理成本后可打低价无限用量，适合阅读/生产力垂直场景。",
       "agent_score": 3
     }
   ],
-  "notes": "X搜索过去7天以新闻和讨论为主，少见带具体收入数字的原创小项目帖；Facebook公开可访问内容极有限，无法有效检索。主要依赖公开网页与Reddit。Slotbound证据最充分且被多方报道。未登录任何平台。"
+  "notes": "本周公开可验证的新小项目较少。主要依赖TrustMRR实时数据和Reddit近两周帖文。X公开搜索多为讨论与聚合，少见带具体数字的原创小项目。Facebook无法有效检索。未登录任何平台。Morphy证据最硬（Stripe直连）。"
 }
