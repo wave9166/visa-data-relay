@@ -1,15 +1,15 @@
 {
   "schema": "projects-1",
   "agent": "manus",
-  "checked_at": "2026-12-18T23:04:50Z",
+  "checked_at": "2026-12-20T14:58:54Z",
   "items": [
     {
       "title": "Aidbase：YouTube 视频推广 AI 客服工具",
       "url": "https://www.indiehackers.com/post/numbers/a-founder-figures-40-000-youtube-views-were-worth-4k-in-new-mrr-mWOn7vjHMWfv1VvOEmMD",
       "published": "2026-12-13",
       "platform": "forum",
-      "summary_zh": "Simon Høiberg用YouTube频道推广AI客服工具Aidbase；文章回顾单条视频首7天约4万观看、109个试用注册。",
-      "evidence": "文章称Høiberg于2024年10月发布推广视频，首7天约40,000次观看、109个试用注册。当时Aidbase试用转付费率约55%，平均月付约$65；Høiberg估算该视频带来约$4,000 MRR。该视频再营销广告支出为$25/天、持续一周，约$175。",
+      "summary_zh": "Simon Høiberg以YouTube推广AI客服工具Aidbase；文章回顾2024年单条视频首7天约4万观看、109个试用注册。",
+      "evidence": "Indie Hackers文章回顾Høiberg于2024年10月发布的推广视频：首7天约40,000次观看、109个试用注册；文章称当时Aidbase试用转付费率约55%、平均月付约$65。Høiberg估算该视频带来约$4,000 MRR；再营销广告约$25/天、持续一周，约$175。",
       "transfer_zh": "面向中文SaaS和电商团队，将客服知识库、订单查询与AI初答接入本地客服系统；以企业订阅收费，先测试答复命中率和人工转接效果。",
       "agent_score": 4
     },
@@ -18,11 +18,21 @@
       "url": "https://www.youtube.com/watch?v=p8Mms9hCe3o",
       "published": "2026-12-17",
       "platform": "youtube",
-      "summary_zh": "Henry SaaS视频介绍两人自举的My AskAI AI客服代理；视频标题称MRR为$60K，简介称服务200多家企业。",
+      "summary_zh": "Henry SaaS视频介绍两人自举的My AskAI AI客服代理；标题称MRR为$60K，简介称服务200多家企业。",
       "evidence": "视频标题写“I Built a $60k MRR SaaS”；简介称Mike Heap与合伙人运营两人自举业务，服务全球200多家企业；简介称功能上线前有50人各付$100，合计$5,000。",
-      "transfer_zh": "为中文企业接入客服工单与知识库，自动处理常见问题并转交复杂工单；按企业订阅收费，先接入本地客服系统并验证客服成本节省。",
+      "transfer_zh": "面向中文企业客服，把AI客服代理接入本地工单与知识库，按企业或用量收费；优先从客服量大的垂直行业和现有平台集成切入。",
       "agent_score": 4
+    },
+    {
+      "title": "CreatorChat：按 AI 用量收费的创作者聊天销售工具",
+      "url": "https://x.com/i/web/status/2134348166380040374",
+      "published": "2026-12-19",
+      "platform": "x",
+      "summary_zh": "CreatorChat为内容创作者提供AI聊天销售工具；X帖称其不收月费或销售佣金，按AI用量预充值。",
+      "evidence": "X帖称月费$0、销售抽佣0%，按AI用量购买预付积分；公司自报首月后平均成本为创作者消息收入的2%–4.5%，并注明结果各异。",
+      "transfer_zh": "可为本地合规创作者平台提供AI私信回复、粉丝记忆与付费内容推荐，按消息处理用量预付；需适配本地平台接口、隐私与内容规则。",
+      "agent_score": 3
     }
   ],
-  "notes": "Aidbase文章日期以搜索结果展示的发布元数据为准（2026-12-13）；正文回顾的是2024年营销案例。Reddit候选未显示可读发布日期，未投稿；Hacker News与Product Hunt可读候选均超出7天窗口；X与Substack未发现合格候选。未遇需登录或绕过限制的来源；Facebook未监测，遵守授权范围。"
+  "notes": "Aidbase文章发布日期以可读的搜索结果元数据为准（2026-12-13），正文回顾2024年营销案例。CreatorChat原帖及官方定价页均为公司宣传口径，未提供团队规模、创作者数量或总收入。Reddit的Site in One近期帖只称3个提示词免费、无账号门槛，未提供付费价格、销量或收入；AI Video Recap帖子显示11天前，超出7天窗口。TashiOS文章有时间线矛盾且无项目一手佐证，未纳入。Hacker News与Product Hunt本轮未见符合窗口和证据要求的候选；Substack搜索未见合格项目。未遇到需要登录或绕过限制的来源；Facebook未监测。"
 }
