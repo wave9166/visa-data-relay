@@ -1,126 +1,126 @@
 {
   "schema": "invcheck-1",
-  "checked_at": "2026-12-19T09:55:53Z",
+  "checked_at": "2026-12-26T09:55:55Z",
   "quotes": [
     {
       "symbol": "^GSPC",
-      "as_of_date": "2026-12-18",
-      "value": 7301.33,
-      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+      "as_of_date": "2026-12-24",
+      "value": 7430.93,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
     },
     {
       "symbol": "^IXIC",
-      "as_of_date": "2026-12-18",
-      "value": 24888.18,
-      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+      "as_of_date": "2026-12-24",
+      "value": 25187.15,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
     },
     {
       "symbol": "^DJI",
-      "as_of_date": "2026-12-18",
-      "value": 49574.63,
-      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+      "as_of_date": "2026-12-24",
+      "value": 50539.15,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
     },
     {
       "symbol": "^SOX",
-      "as_of_date": "2026-12-18",
-      "value": 10194.41,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 9743.25,
+      "source_url": "https://blog.econplex.com/economy-news/week-in-review-dec-25-2026/"
     },
     {
       "symbol": "^VIX",
-      "as_of_date": "2026-12-18",
-      "value": 17.39,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 14.82,
+      "source_url": "https://blog.econplex.com/economy-news/week-in-review-dec-25-2026/"
     },
     {
       "symbol": "^N225",
-      "as_of_date": "2026-12-18",
-      "value": 60482.35,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      "as_of_date": "2026-12-25",
+      "value": 60245.04,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-25/"
     },
     {
       "symbol": "^HSI",
-      "as_of_date": "2026-12-18",
-      "value": 22006.64,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 22697.41,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-25/"
     },
     {
       "symbol": "000001.SS",
-      "as_of_date": "2026-12-18",
-      "value": 3619.74,
-      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/"
+      "as_of_date": "2026-12-25",
+      "value": 3557.74,
+      "source_url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-25/"
     },
     {
       "symbol": "^TNX",
-      "as_of_date": "2026-12-18",
-      "value": 4.979,
-      "source_url": "https://dependability.us/articles/afternoon-2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 5.028,
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
     },
     {
       "symbol": "GC=F",
-      "as_of_date": "2026-12-18",
-      "value": 3675.1,
-      "source_url": "https://tapeboard.com/blog/market-pulse-2026-12-18"
+      "as_of_date": "2026-12-24",
+      "value": 3646.7,
+      "source_url": "https://strongtoweradvisors.net/market-commentary/2026-12-24"
     },
     {
       "symbol": "CL=F",
-      "as_of_date": "2026-12-18",
-      "value": 81.05,
-      "source_url": "https://tapeboard.com/blog/market-pulse-2026-12-18"
+      "as_of_date": "2026-12-24",
+      "value": 80.93,
+      "source_url": "https://strongtoweradvisors.net/market-commentary/2026-12-24"
     },
     {
       "symbol": "CNY=X",
-      "as_of_date": "2026-12-18",
-      "value": 6.7056,
+      "as_of_date": "2026-12-25",
+      "value": 6.6866,
       "source_url": "https://www.exchangerates.org.uk/USD-CNY-exchange-rate-history.html"
     },
     {
       "symbol": "ANT",
-      "as_of_date": "2026-12-18",
-      "value": 155.07,
-      "source_url": "https://finnhub.io/?q=%22ANT%22"
+      "as_of_date": "2026-12-24",
+      "value": 157.05,
+      "source_url": "https://stockanalysis.com/stocks/ant/history/"
     },
     {
       "symbol": "GOOGL",
-      "as_of_date": "2026-12-18",
-      "value": 282.49,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 292.91,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "TSM",
-      "as_of_date": "2026-12-18",
-      "value": 355.06,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 348.11,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "NVDA",
-      "as_of_date": "2026-12-18",
-      "value": 141.22,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 141.83,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "MSFT",
-      "as_of_date": "2026-12-18",
-      "value": 452.15,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 466.63,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "TSLA",
-      "as_of_date": "2026-12-18",
-      "value": 393.33,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 393.52,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "META",
-      "as_of_date": "2026-12-18",
-      "value": 712.46,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 736.89,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     },
     {
       "symbol": "AMZN",
-      "as_of_date": "2026-12-18",
-      "value": 264.38,
-      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-18/"
+      "as_of_date": "2026-12-24",
+      "value": 274.21,
+      "source_url": "https://stockanaliz.com/stock-market-today/2026-12-24/"
     }
   ],
   "notes": ""
