@@ -1,1 +1,177 @@
-{"checked_at":"2026-12-19T10:31:31Z","items":[{"evidence":"Series A $13.3M，Standard Capital领投，累计融资$15M；用户100万，月活30.1万，日活5.3万；2026年11月收入$59.1万，年化收入run rate $700万，广告占收入92%","muse_score":5,"published":"2026-12-15","reason":"免费+广告+开源权重模型的小团队变现路径有完整用户与收入数字可参照。","region":"US","source_type":"official","summary_zh":"Freebuff以广告补贴免费AI编程助手与聊天产品，10人团队，收入92%来自广告。","title":"Freebuff raises $15M to make all consumer AI apps free","type":"case","url":"https://freebuff.com/blog/freebuff-series-a"},{"evidence":"融资$1300万，Fika Ventures领投，Bloomberg Beta、MXV Capital参投，14名客户个人参投；300多家律所使用","muse_score":4,"published":"2026-12-15","reason":"垂直行业里把AI嵌入计费这一核心收入流程，且客户直接参投验证付费意愿。","region":"US","source_type":"official","summary_zh":"Ajax在律师电脑后台自动起草工时记录并汇总律所经营数据，已有300多家律所使用。","title":"Ajax Raises $13 Million Led by Fika Ventures, with 14 Customers Among Its Investors","type":"case","url":"https://joinajax.com/raise"},{"evidence":"本轮融资$900万，BRM领投，Sapir Group、Victory、Eyal Segal参投；累计融资$1800万","muse_score":4,"published":"2026-12-17","reason":"智能体购物从线上延伸到实体门店，是电商卖家与零售商的新接入层机会。","region":"OTHER","source_type":"media","summary_zh":"以色列ShopperAI建连接AI智能体与实体零售的基础设施，让智能体实时理解并作用于门店。","title":"ShopperAI bags funding as the next AI revolution takes place in the physical world","type":"ecom","url":"https://www.retailtechinnovationhub.com/home/2026/12/17/shopperai-bags-funding-as-the-next-ai-revolution-takes-place-in-the-physical-world"},{"evidence":null,"muse_score":4,"published":"2026-12-16","reason":"大平台把“卖给智能体”做成标准功能，商家侧的智能体可发现性与授权成交成为新需求。","region":"US","source_type":"media","summary_zh":"Adobe Commerce Business Agent让商家识别消费者个人AI智能体、读懂意图并在商家授权范围内完成交易。","title":"Adobe Launches Tools to Help Companies Deal with AI Agents","type":"ecom","url":"https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Adobe-Launches-Tools-to-Help-Companies-Deal-with-AI-Agents-177965.aspx"},{"evidence":"种子轮$600万，Glasswing Ventures与Runa Capital共同领投，OpenAI、Nvidia等公司天使参投；称一制造客户产能提升至3倍","muse_score":4,"published":"2026-12-17","reason":"智能体从聊天建议走向有环境、有预算、能执行完工的运营层，种子轮即可验证。","region":"US","source_type":"official","summary_zh":"Solid给每个智能体配独立机器、账号与批准预算，端到端跑企业运营流程。","title":"Solid Raises $6M Seed to Deliver Autonomous Business Operations","type":"funding","url":"https://solid.tech/news/seed-round"},{"evidence":"种子轮€1200万，OneTarget领投；首批企业客户含Holland & Barrett；公司称自动解决最高90%请求、支持50多种语言","muse_score":4,"published":"2026-12-15","reason":"客服智能体的瓶颈在客户数据打通，卖数据层比卖单点机器人更可复制到电商售后。","region":"EU","source_type":"media","summary_zh":"苏黎世Mentiora建统一客户数据层，客服智能体可跨语音、聊天、邮件处理退款与改派配送。","title":"Mentiora raises €12M to build the customer data layer for enterprise AI","type":"funding","url":"https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai/"},{"evidence":"种子轮$335万，Y Combinator领投；平台含82个模型，排行榜基于950多万次人工投票","muse_score":4,"published":"2026-12-16","reason":"不做单模型生成、做工作流编排，是小团队切入长内容生产的可复制打法。","region":"US","source_type":"media","summary_zh":"Koyal Act 3从完整剧本出发，调度82个图像、视频与剪辑模型生成分镜与长片粗剪。","title":"AI filmmaking startup Koyal to turn scripts into feature-length films","type":"idea","url":"https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/"},{"evidence":"战略融资$40亿，估值$2360亿，TPG领投；收入run rate超$80亿、同比增长超70%；2万多家组织使用其平台","muse_score":3,"published":"2026-12-16","reason":"企业AI预算正流向数据上下文层与常驻智能体，规模虽大但方向信号明确。","region":"US","source_type":"official","summary_zh":"Databricks年化收入run rate破80亿美元，新增金投向企业智能体Genie与开源上下文层Unity Ontology。","title":"Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year","type":"case","url":"https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"},{"evidence":"E轮$5亿，估值$250亿，Goldman Sachs Alternatives旗下Growth Equity领投；客户超5000家，2026年5月年化收入run rate $2.5亿","muse_score":3,"published":"2026-12-14","reason":"智能体并发访问正在重塑数据库与可观测工具的付费需求。","region":"US","source_type":"media","summary_zh":"ClickHouse卖面向AI智能体并发查询的数据库与数据基础设施，并收购了LLM可观测平台Langfuse。","title":"ClickHouse raises $500M at $25B valuation from Goldman Sachs","type":"case","url":"https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"},{"evidence":"C轮$2亿，NEA领投，Zanbato、Battery Ventures、Sound Ventures等参投；估值$21亿（TechCrunch引Semafor）","muse_score":3,"published":"2026-12-15","reason":"模型可解释与第三方审计成为大实验室愿意付费的新服务品类。","region":"US","source_type":"media","summary_zh":"Goodfire帮AI实验室解读模型内部行为，并作为嵌入式审计方为OpenAI做安全审计。","title":"Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation","type":"funding","url":"https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"},{"evidence":"融资$10亿，估值$200亿，Cyberstarts领投，Goldman Sachs、Accel、Sequoia、Blackstone参投","muse_score":3,"published":"2026-12-16","reason":"智能体权限审批与运行时管控是企业部署智能体前必须买的控制层。","region":"US","source_type":"media","summary_zh":"Cyera的Omni平台实时监控并审批企业智能体对数据的每一次动作。","title":"Cyera, a cybersecurity startup focused on agent safety, raises $1B","type":"funding","url":"https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"},{"evidence":"早期融资$1.8亿，NEA领投，Menlo Ventures、First Round Capital、Sequoia Capital等20多家参投","muse_score":3,"published":"2026-12-15","reason":"多智能体编排与配置优化被头部机构重注，是平台层创业的方向信号。","region":"US","source_type":"official","summary_zh":"All Purpose做多智能体团队的自适应配置层，为企业与政府优化模型、工具与监督的组合。","title":"All Purpose Debuts With $180 Million to Build Safe, Capable, and Efficient Collective Intelligence","type":"funding","url":"https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"},{"evidence":"融资$2亿，估值$15亿，Greenoaks领投，Thrive Capital、Sequoia、Redpoint、Swish参投；累计融资$2.8亿，员工60多人","muse_score":3,"published":"2026-12-15","reason":"发布前模型安全测试成为大实验室的刚需外包服务，客户名单即壁垒。","region":"OTHER","source_type":"media","summary_zh":"Irregular在受控沙箱中测试OpenAI、Anthropic、Google、Meta未发布模型的网络安全风险。","title":"Security lab Irregular, linked to rogue agent breaches, raises $200m","type":"funding","url":"https://en.globes.co.il/en/article-security-lab-irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541"}],"notes":"窗口2026-12-12至2026-12-19。聚合站仅作线索发现，条目均追到公司官网、新闻稿或媒体原文并打开核对标题、日期与数字；Adobe官网新闻稿打开时跳回新闻中心首页，故该条改用媒体对同一发布的报道。本周中文检索未找到窗口内可核实一手来源的中国AI商机条目，未凑数收录。Freebuff收入与用户数为公司自报口径，已在evidence中按原文呈现。","schema":"aicases-1","window_from":"2026-12-12","window_to":"2026-12-19"}
+{
+  "schema": "aicases-1",
+  "checked_at": "2026-12-26T10:34:04Z",
+  "window_from": "2026-12-19",
+  "window_to": "2026-12-26",
+  "items": [
+    {
+      "title": "This Note-Taking Startup Is Eyeing $560 Million in Sales. Its Biggest Hurdle Is a Social Taboo",
+      "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "source_type": "media",
+      "published": "2026-12-21",
+      "type": "case",
+      "region": "US",
+      "summary_zh": "Plaud卖AI录音设备转写总结对话，硬件约占收入三分之二，其余为AI软件订阅。",
+      "evidence": "7300万美元A轮（Vertex Ventures、Carbide Ventures等），估值超10亿美元；超300万用户、超8000家企业客户；2025年销售额2.8亿美元，2026年预计5.6亿美元（公司预计）；Pro订阅100美元/年、Unlimited 240美元/年",
+      "reason": "硬件入口加订阅的收费结构已被大额销售验证，可复制到垂直职业场景。",
+      "muse_score": 5
+    },
+    {
+      "title": "How to Plug AI Into Pro Tools: $6,600 Verified MRR, Team of 2",
+      "url": "https://opcreport.cn/opc-report-2026-12-21-1200/",
+      "source_type": "media",
+      "published": "2026-12-21",
+      "type": "case",
+      "region": "OTHER",
+      "summary_zh": "巴西2人团队把AI建模助手装进Blender；波兰一人公司把语音笔记转社媒帖子按席位收费。",
+      "evidence": "3D-Agent经TrustMRR核验MRR 6639美元、约240个订阅；CaptureFlow MRR 4868美元、7-8个订阅，定价Pro 49美元/月、Business 69美元/席/月、Agency 99美元/席/月",
+      "reason": "小团队靠嵌入专业工具或按席位定价即可获得可核验收入，复制门槛低。",
+      "muse_score": 4
+    },
+    {
+      "title": "AI Assistant Startup Pickle Raises $73 Million",
+      "url": "https://en.sedaily.com/business/2026/12/22/ai-assistant-startup-pickle-raises-73-million",
+      "source_type": "media",
+      "published": "2026-12-22",
+      "type": "case",
+      "region": "US",
+      "summary_zh": "Pickle的个人AI智能体跨网站和应用代打电话、订位、询价和购物，每步需用户批准。",
+      "evidence": "融资7300万美元，投资方含Altos Ventures、DSC Investment、Base Ventures、Krew Capital、Three Body Partners、Y Combinator、NFX；韩国月活约2个月内从约4万增至约100万",
+      "reason": "能真正执行任务的消费级智能体在单一市场快速获客，路径可借鉴。",
+      "muse_score": 4
+    },
+    {
+      "title": "Meet Shell: custom software for every business",
+      "url": "https://www.shopify.com/news/introducing-shell",
+      "source_type": "official",
+      "published": "2026-12-21",
+      "type": "ecom",
+      "region": "GLOBAL",
+      "summary_zh": "Shopify发布Shell，AI智能体团队在真实店铺数据上建定制应用、改商品订单客户页并跑定时任务，改动默认先存草稿。",
+      "evidence": "包含在每一个Shopify套餐中，Mac和网页端可用；官方未公布单独价格或使用量",
+      "reason": "电商平台把智能体建软件做成套餐内能力，商家定制工具和服务商打法都要调整。",
+      "muse_score": 4
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source_type": "media",
+      "published": "2026-12-21",
+      "type": "tool",
+      "region": "EU",
+      "summary_zh": "Earendil发布开源Pi Roam，多人可共同构建、分享和运行AI智能体，另售Radius付费推理等服务。",
+      "evidence": "2500万美元种子轮，USV、Accel、Balderton领投；Pi Durable周下载量240万次（CEO向TechCrunch表示）；DeepSeek、Cloudflare、Vercel、Hugging Face在Pi上构建",
+      "reason": "开源智能体框架加付费基础设施的商业模式已有大企业采用和融资验证。",
+      "muse_score": 4
+    },
+    {
+      "title": "Avartha Raises $7M to Build Infrastructure for Real-Time AI Agents",
+      "url": "https://avartha.ai/blog/avartha-raises-7m/",
+      "source_type": "official",
+      "published": "2026-12-22",
+      "type": "tool",
+      "region": "US",
+      "summary_zh": "Avartha做实时AI基础设施和全开放模型语音智能体Ava，面向客服、预约、订单、催收等场景。",
+      "evidence": "700万美元inception轮，Air Street Capital领投；Ava定价2.50美元/小时对话；公司称已与大型企业和语音AI公司合作",
+      "reason": "语音智能体按小时明码标价且用开放模型，适合做垂直行业语音服务。",
+      "muse_score": 4
+    },
+    {
+      "title": "Sterling raises $30 million to put an AI-run portfolio in every investor's account",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425579/0/en/sterling-raises-30-million-to-put-an-ai-run-portfolio-in-every-investor-s-account.html",
+      "source_type": "official",
+      "published": "2026-12-21",
+      "type": "case",
+      "region": "US",
+      "summary_zh": "Sterling的AI智能体研究上市公司并拟在客户本人券商账户运行组合，研究系统已上线，组合产品待发布。",
+      "evidence": "融资3000万美元，Lightspeed与Ribbit Capital领投，DRW、Motive Partners参投；订阅30美元/月；覆盖超1万家公司",
+      "reason": "把机构投研流程做成30美元月订阅，定价和产品形态值得拆解。",
+      "muse_score": 3
+    },
+    {
+      "title": "DALPHA Raises $35 Million in Series A Funding to Develop AI That Predicts Human Behavior",
+      "url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+      "source_type": "official",
+      "published": "2026-12-21",
+      "type": "funding",
+      "region": "OTHER",
+      "summary_zh": "首尔DALPHA开发预测人对价格、产品等决策反应的Social World Models，卖给企业做决策前模拟。",
+      "evidence": "3500万美元A轮，投资方含K2 Investment Partners、Legend Capital、KRAFTON、Mirae Asset Venture Investment等；已服务超300家企业客户",
+      "reason": "用行为模拟帮企业预演定价和上新，是可向零售品牌销售的新服务形态。",
+      "muse_score": 3
+    },
+    {
+      "title": "XIOS/3 Unveils the Format AI Will Write Software in, Instead of Code",
+      "url": "https://www.prnewswire.com/news-releases/xios3-unveils-the-format-ai-will-write-software-in-instead-of-code-302972766.html",
+      "source_type": "official",
+      "published": "2026-12-21",
+      "type": "idea",
+      "region": "EU",
+      "summary_zh": "瑞典XIOS/3提出低token的AI输出格式加边缘运行时，Studio已接Claude并开放候补名单。",
+      "evidence": "获1200万欧元支持，投资方含Xcerion、M2 Asset Management，瑞典创新机构Vinnova支持；含20项美国专利",
+      "reason": "降低AI生成软件的token与维护成本是明确付费痛点，格式层有创业空间。",
+      "muse_score": 3
+    },
+    {
+      "title": "SAP to Acquire Pigment",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "source_type": "official",
+      "published": "2026-12-22",
+      "type": "case",
+      "region": "EU",
+      "summary_zh": "SAP与AI原生企业计划平台Pigment进入独家收购谈判，交易条款未披露，尚未交割。",
+      "evidence": "客户含Unilever、Siemens、Danone、Snowflake、ServiceNow、Anthropic、ElevenLabs、Uber；收购条款未披露",
+      "reason": "AI原生计划软件被ERP巨头收购谈判锁定，说明垂直企业软件的退出路径。",
+      "muse_score": 3
+    },
+    {
+      "title": "Apkudo raises $105 million to accelerate AI innovation and scale its Device Passport platform",
+      "url": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html",
+      "source_type": "official",
+      "published": "2026-12-21",
+      "type": "ecom",
+      "region": "US",
+      "summary_zh": "Apkudo为二手设备回收、翻新、保险和回收环节建Device Passport，用AI判断每台设备的最高价值去向。",
+      "evidence": "新融资1.05亿美元，MUFG与Grotech Ventures锚定，Harbert Growth Partners、Lavrock Ventures、MissionOG参投；模型训练数据来自超8000万台设备",
+      "reason": "跨境二手电子和逆向物流可用设备数据定价分级，数据壁垒清晰。",
+      "muse_score": 3
+    },
+    {
+      "title": "PeaSmart raises $14.9M angel round for AI sleep-tech topper",
+      "url": "https://dealroom.co/news/184636-peasmart-raises-14-9m-angel-round-for-ai-sleep-tech-topper/",
+      "source_type": "media",
+      "published": "2026-12-24",
+      "type": "funding",
+      "region": "CN",
+      "summary_zh": "广州豌豆智能做智能温控床笠，整夜采集生理信号并调温，AI模型分析数据提示健康风险。",
+      "evidence": "天使轮约1亿元人民币，清松资本领投、君联资本跟投；首款产品量产并面向北美发售（中文来源口径为亿元级）",
+      "reason": "无佩戴睡眠硬件加AI分析是消费健康硬件的可复制切口，已量产出海。",
+      "muse_score": 3
+    },
+    {
+      "title": "Clixie AI Completes $1 Million Seed Round Led by CitySide Ventures and Birmingham Angels",
+      "url": "https://www.prnewswire.com/news-releases/clixie-ai-completes-1-million-seed-round-led-by-cityside-ventures-and-birmingham-angels-302972897.html",
+      "source_type": "official",
+      "published": "2026-12-22",
+      "type": "idea",
+      "region": "US",
+      "summary_zh": "Clixie用AI把培训录像变成带测验、章节和分支路径的互动视频，无代码并带完成率分析。",
+      "evidence": "100万美元种子轮，CitySide Ventures与Birmingham Angels领投；现任和过往客户含Google、密歇根大学、BLOX Digital；另获5万美元Detroit Startup Fund资助",
+      "reason": "把存量培训视频转成可测量的互动课程，是小团队可切入的B2B服务。",
+      "muse_score": 3
+    },
+    {
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "source_type": "official",
+      "published": "2026-12-22",
+      "type": "funding",
+      "region": "OTHER",
+      "summary_zh": "东京Mujin以MujinOS连接协调工厂和仓库机器人，做物理AI工业自动化平台。",
+      "evidence": "D轮扩展融资1.68亿美元（股权7000万美元、债务9800万美元），股权投资方含DENSO、Hulic、Mizuho Capital等；累计融资5.79亿美元",
+      "reason": "仓库自动化软件平台获产业资本加债务融资，显示物理AI的变现路径。",
+      "muse_score": 2
+    }
+  ],
+  "notes": "窗口2026-12-19至2026-12-26，圣诞周发布量偏少。Pickle的7300万美元有媒体称A轮、另有媒体称种子轮以来累计，本包按首尔经济日报原文不写轮次名。Plaud的2026年5.6亿美元为公司预计、非已实现收入。SAP收购Pigment仅独家谈判、条款未披露。豌豆智能中文来源只披露亿元级，约1亿元为Dealroom口径。感知阶跃Creati.ai（12-15报道）与Obin（12-08宣布）在窗口外，未收录。"
+}
