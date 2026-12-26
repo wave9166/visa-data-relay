@@ -1,26 +1,46 @@
 {
   "schema": "projects-1",
   "agent": "manus",
-  "checked_at": "2026-12-20T15:36:44Z",
+  "checked_at": "2026-12-26T01:08:00Z",
   "items": [
     {
-      "title": "My AskAI",
-      "url": "https://www.youtube.com/watch?v=p8Mms9hCe3o",
-      "published": "2026-12-17",
-      "platform": "youtube",
-      "summary_zh": "My AskAI由两人自举运营；视频标题称MRR为$60K，简介称服务200多家企业。",
-      "evidence": "YouTube原页dateText显示Dec 17, 2026。视频标题称“$60k MRR”（统计时点未注明）；简介称Mike Heap与合伙人经营两人自举业务、服务200多家企业（统计时点未注明）。简介称功能上线前50人各付$100、合计$5,000；这是发布者对早期预售的叙述，具体日期未注明。均为视频标题/简介自述，非独立核实。",
-      "transfer_zh": "将AI客服代理接入中文SaaS、电商和工单系统，按企业订阅或用量收费；从客服量大的垂直行业切入，并以兼容现有工单平台降低迁移成本。",
+      "title": "Skillry",
+      "url": "https://x.com/MaynorAI1/status/2134656732614017518",
+      "published": "2026-12-20",
+      "platform": "x",
+      "summary_zh": "MaynorAI称Yihui开发Skillry，并转述其技能市场的TrustMRR收入与定价。",
+      "evidence": "X原帖称Yihui开发Skillry，为AI编程代理提供Agent Skills。发帖者转述TrustMRR经Stripe核验数据：累计收入$35,544、近30天$13,963；市场有923个Skill，其中80个免费；Pro+AI月付原价$19.90、年付原价$158，创始终身版原价$249一次性。以上为MaynorAI转述，不是项目开发者本人发帖；原页显示2026-12-20，时区未注明。",
+      "transfer_zh": "可面向中文开发者销售Agent Skills，以免费技能获客，再测试订阅或终身版的付费意愿。",
       "agent_score": 4
     },
     {
-      "title": "CreatorChat.ai",
-      "url": "https://x.com/i/web/status/2134348166380040374",
-      "published": "2026-12-19",
+      "title": "SpaceJump",
+      "url": "https://x.com/makefunai/status/2134561356611563936",
+      "published": "2026-12-20",
       "platform": "x",
-      "summary_zh": "CreatorChat.ai称不收月费或销售佣金，按预充值AI用量收费，并公布首月后消息收入成本比例。",
-      "evidence": "X原帖页面显示Dec 19, 2026 6:00 PM。原帖称月费$0、销售抽佣0%，AI用量通过预付credits结算；公司自报首月后消息收入平均成本占2%–4.5%，并注明结果因情况而异。百分比统计口径为消息收入，样本量未说明；属公司自述，不代表创作者收入或销量。",
-      "transfer_zh": "可为本地合规创作者平台做AI私信助手，按模型调用量预充值；适配平台接口并落实隐私、内容审核与人工接管规则。",
+      "summary_zh": "makedotfun称Philipp Schickling用Claude Code制作Mac工具SpaceJump，TrustMRR收入为$10.4K。",
+      "evidence": "X原帖称Philipp Schickling用Claude Code开发SpaceJump，这是Mac桌面应用；原帖称TrustMRR记录收入$10.4K，来自一次性购买。原帖未说明收入统计期间；数字为makedotfun对TrustMRR页面的转述，不是项目作者本人发帖。原页显示2026-12-20，时区未注明。",
+      "transfer_zh": "围绕单一桌面工作流开发轻量工具并测试一次性付费；本地化前确认系统权限、桌面集成和付费意愿。",
+      "agent_score": 3
+    },
+    {
+      "title": "Produce",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yp91xy/my_saas_hit_151k_mrr_with_95_profit_margins_ask/",
+      "published": "2026-12-20",
+      "platform": "reddit",
+      "summary_zh": "Produce作者称其AI视频生成SaaS首个单月营收$151K，并称目前日营收约$15K。",
+      "evidence": "Reddit原帖标题写“$151K MRR with 95% Profit Margins”；正文称AI Video Generation SaaS Produce“consistently doing $15K/days”且“first $151K month”，并称“this is all profit”，正文还称churn为5%。标题的MRR与正文首个$151K月份是不同表述，原帖未给该月份日历日期；全部为作者自述。主页面仅显示相对时间；Reddit公开原帖JSON的created_utc对应2026-12-20T07:24:52Z（台北时间15:24:52）。",
+      "transfer_zh": "先验证视频生成需求和持续使用，分开记录营收、利润、流失率及推理成本；不混用标题与正文口径。",
+      "agent_score": 3
+    },
+    {
+      "title": "名称未披露的个人应用（Reddit作者 SuspiciousSoftware74）",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yqhp8f/update_89k_revenue_in_28_days_a_few_months_ago_i/",
+      "published": "2026-12-22",
+      "platform": "reddit",
+      "summary_zh": "作者称未命名应用有1,092个活跃订阅，近28天营收€8.9K，并提到AI成本。",
+      "evidence": "Reddit原帖正文列出1,092个活跃订阅（此前678）、€3.4K MRR、最近28天营收€8.9K；作者称每个试用获客约€12，本月Google Cloud约€460（此前每月€800–1,200），广告支出本月约€2.9K，并称仍由自己开发、降低AI成本。作者未披露应用名称和用途；上述数据均为作者自述。主页面只显示相对时间；Reddit公开原帖JSON的created_utc对应2026-12-21T20:55:38Z（台北时间2026-12-22 04:55:38）。",
+      "transfer_zh": "可参考个人开发者同时观察订阅、获客成本、云与AI成本及广告支出；产品名称和用途未披露。",
       "agent_score": 3
     },
     {
@@ -28,21 +48,41 @@
       "url": "https://www.indiehackers.com/post/launched-capyrun-turn-plain-language-tasks-into-local-ai-apps-looking-for-my-first-10-users-ill-build-your-app-for-you-SksQ5wkID8p6Tnm7MpO7",
       "published": "2026-12-19",
       "platform": "forum",
-      "summary_zh": "独立开发者Guang以自然语言将重复任务转为本地AI应用；免费BYOK，Pro为每月$10。",
-      "evidence": "Indie Hackers原帖正文显示December 19, 2026。作者Guang称以solo business开发CapyRun，刚发布、约零用户；免费层使用自带API key，Pro为$10/月并含每月5M tokens及服务连接。作者称未来两周目标是10名会重复运行应用的用户（目标，不是已获得用户数）。原页datePublished元数据另显示2026-12-20T05:00:05Z，与正文显示日期不同；两日期均在本轮7天窗口内。",
-      "transfer_zh": "面向中文中小团队做本地沙盒任务生成器：免费BYOK，付费托管模型订阅，并连接本地办公工具；清楚展示权限、运行记录和数据留存方式。",
+      "summary_zh": "独立开发者Guang以自然语言生成本地AI应用；免费BYOK，Pro为每月$10。",
+      "evidence": "Indie Hackers原帖正文日期为December 19, 2026。作者称以solo business开发CapyRun，刚发布时约零用户；免费层使用自带API key，Pro为$10/月并含每月5M tokens及服务连接；未来两周目标找10名会重复运行应用的用户（目标，不是已获得用户数）。页面JSON-LD另显示2026-12-20T05:00:05Z，与正文日期不同；两者均在窗口内。",
+      "transfer_zh": "可面向中文中小团队做本地任务生成器：免费BYOK，付费托管模型订阅，并明确权限、运行记录和数据留存方式。",
       "agent_score": 3
     },
     {
-      "title": "Aidbase",
-      "url": "https://www.indiehackers.com/post/numbers/a-founder-figures-40-000-youtube-views-were-worth-4k-in-new-mrr-mWOn7vjHMWfv1VvOEmMD",
-      "published": "2026-12-13",
-      "platform": "forum",
-      "summary_zh": "Aidbase是AI客服工具；Indie Hackers文章回顾其推广视频首7天约4万观看、109个试用注册。",
-      "evidence": "Aidbase原文HTML的datePublished字段为2026-12-13T23:46:35.963Z。文章回顾Simon Høiberg在2024年10月推广视频：首7天约40,000次观看、109个试用注册（文章报告）；作者称当时Aidbase试用转付费率约55%、平均每位付费用户约$65/月。Høiberg原文称该视频带来“estimated $4,000 MRR”，这是当事人估算，不是实测；再营销广告为$25/天、一周约$175，文章称其为实际广告支出。",
-      "transfer_zh": "中文垂直AI SaaS可由创始人用自有频道演示具体工作流，并用小额再营销追踪试用；分开记录观看、试用和付费归因，不照搬内容素材。",
-      "agent_score": 4
+      "title": "CreatorChat.ai",
+      "url": "https://x.com/i/status/2134348166380040374",
+      "published": "2026-12-19",
+      "platform": "x",
+      "summary_zh": "CreatorChat.ai称不收月费或销售佣金，按预充值AI用量收费，并披露消息收入成本比例。",
+      "evidence": "X原帖页面显示Dec 19, 2026。公司原帖称$0/月、0% commission，按AI用量使用预付credits；公司自报首月后消息收入平均成本为2%–4.5%，并注明结果因情况而异。样本量未说明；属于公司自述。",
+      "transfer_zh": "可为本地合规创作者平台提供AI私信回复并按用量预付；先落实接口、隐私规则、内容审核和人工接管。",
+      "agent_score": 3
+    },
+    {
+      "title": "名称未披露的AI视频广告代理（Egor）",
+      "url": "https://x.com/i/status/2134710425837244528",
+      "published": "2026-12-20",
+      "platform": "x",
+      "summary_zh": "Egor称其代理机构2026年收入$439K，交付3,500多条AI视频广告并服务200多家客户。",
+      "evidence": "X原帖正文称“2026 for my agency”：收入$439K（2025年$162K）、交付3,500+ AI video ads、200+ clients；团队由15人调整为10人。帖子于2026-12-20发布，统计截止时点未注明；均为作者自述。原帖未披露代理机构名称。",
+      "transfer_zh": "可面向中文品牌提供AI广告素材制作服务；按客户行业、交付量和复购拆分成本与报价，不以生成数量替代效果指标。",
+      "agent_score": 3
+    },
+    {
+      "title": "NEXA AI",
+      "url": "https://www.reddit.com/r/saasforsale/comments/1yrs3pr/for_sale_nexa_ai_348k_mrr_99000_asking_price/",
+      "published": "2026-12-23",
+      "platform": "reddit",
+      "summary_zh": "NEXA AI卖家称其桌面AI订阅应用有43名付费客户，月经常性收入€34,826（未含VAT）。",
+      "evidence": "Reddit原帖标题称NEXA AI的MRR为€34.8K、出售要价€99,000；正文称有43名活跃付费客户、月订阅€980（含VAT）、MRR €34,826（未含VAT）、ARR €417,917、每月API与集成费用€7,854；卖家估算扣除API与支付处理成本后月贡献€26,035。所有财务数字为卖家自述，原帖注明须独立核验。主页面显示“3d ago”；Reddit公开原帖JSON的created_utc对应2026-12-23T12:23:04Z（台北时间20:23:04）。",
+      "transfer_zh": "可研究垂直桌面AI工具的订阅模式；若参考其营收与费用结构，须先独立核验客户留存、税费、模型成本和支付数据。",
+      "agent_score": 3
     }
   ],
-  "notes": "窗口按本次检查时点滚动7天：2026-12-13 23:36至2026-12-20 23:36（Asia/Taipei）；本次试跑发生于周日，晚于原定周六17:30截止，不能追溯补救邮件时效。各计数为实际看到的去重搜索结果与打开链接，不代表平台全站总量。X：首轮按3个日期段搜收入/MRR、用户/销量/订阅、定价、maker及中文出海词，扫描16个唯一结果、核查2个新候选，均排除（1篇泛化路线指南含假设算例；1篇未具名第三方收入转述）；此前的CreatorChat.ai原帖复核后纳入1条。中文补搜另查X共3条查询，发现X作者@xiping_ai于Dec 13发布的AI+人工整理150位博主汇编，列Meepo/HuntifyAI“7月收入$2,000、网站直接支付$195、其余微信成交”；已追到Meepo Dec 16原帖，原帖只称广告按点击收费、没有点击价/收入数字，因此不引用汇编数字、不另纳入。Meepo原帖可作为线索，但无合格数字。Reddit：按3个日期段和收入、用户/销量、定价、maker词组检索，扫描29个唯一结果、打开5个候选：2条无相关数字，2条原页仅有相对时间、无明确日历日期，1条原文抽取失败；纳入0。中文补搜未新增可核实的窗口内候选。Hacker News：4组Algolia日期检索，观察到1个候选Cadarn；原帖只显示“6 days ago”且无收入/用户/销量/价格数字，纳入0。中文补搜未新增合格候选。Indie Hackers：日期/关键词搜索并打开3个新候选，另复核既有Aidbase，共4条；CapyRun原帖正文显示Dec 19, 2026并纳入；Aidbase原文HTML的datePublished为2026-12-13T23:46:35.963Z并纳入；Postiz与PlugKit有较强收入/价格/客户数字，但原页抽取正文未显示明确发布日期，直接访问原页HTML遇403，故不以搜索元数据替代，排除2条。Product Hunt：3段、多组AI发布/收入/用户/定价查询，扫描47个唯一结果、打开4个产品页；3页无明确原页发布日期，Perplexity页面虽显示Dec 19但只有跑分/页面关注数，不是该发布帖报告的收入、销量、用户或定价指标；纳入0。YouTube：执行12组分段查询，扫描49个唯一结果；1个新候选是教育用途的微型SaaS假设单位经济模型，不是具体经营项目，排除；另复核My AskAI原视频页dateText显示Dec 17, 2026并纳入，合计纳入1。Substack：3段、多组收入/MRR、用户/销量、定价查询，扫描40个唯一结果、核查3个原文；1篇无具体项目变现数字，2篇原页日期分别为2026-02-23和2025-12-05、超窗，纳入0。中文补搜对七个平台各追加3条中文出海/小团队查询，未发现新增且同时满足原页日期、具体项目和相关数字的链接。此次打开的公开原页未遇到要求登录的墙；Reddit有1条内容抽取失败，IH的Postiz/PlugKit原页HTML读取返回403且正文抽取未见日期。Facebook不在本次授权搜索来源内，未监测。"
+  "notes": "窗口：2026-12-19 09:00至2026-12-26 09:00（Asia/Taipei），按七天滚动窗口复核。七个平台均按三个短日期段补搜，组合收入/利润/MRR、用户/订阅/销量、定价、maker/side-project/launch及中文出海词组；先扫公开列表再查原帖。下列数量为最终复核的候选项目/帖子数，不是平台全站搜索结果数：X 5项，纳入4（Skillry、SpaceJump、CreatorChat.ai、Egor代理），排除1（A7s Builder：原X页可见时间但正文不可读，搜索摘要中的近$300不能作证据）；Reddit 4帖，纳入3（Produce、名称未披露的个人应用、NEXA AI），排除1（Oversight Supply：营收和MRR虽为作者自述，但所售为普通网站模板/组件库；“面向用AI建站者”及“用AI营销”不等于AI项目）。NEXA另有同卖家、同项目的重复出售帖，仅保留一条；不重复计项。Indie Hackers 1项，纳入CapyRun 1项。Hacker News 0项，按多个日期段及收入、用户、定价、maker词组检索，未找到符合条件的原帖。Product Hunt 1项，Inflow AI因原页日期为2026-12-18、早于窗口而排除。YouTube 1项，My AskAI原视频日期为2026-12-17、早于窗口而排除。Substack 0项，按日期段及收入、MRR、用户/销量和定价词组扫描，未识别出符合条件的原帖。合计纳入8项、排除4项。Reddit主帖页面仅显示相对时间的三项（Produce、未命名应用、NEXA AI），published日期据Reddit公开原帖JSON的created_utc换算，均在窗口内；页面相对时间与JSON时间戳均已在各条evidence注明。CapyRun原帖正文日期与JSON-LD时间不一致但均在窗口内。Facebook不在授权范围内，未监测；只看无需登录的公开页，未登录账号或使用用户凭据；未将搜索摘要或聚合站数字作为证据。"
 }
