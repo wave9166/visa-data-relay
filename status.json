@@ -1,1 +1,12 @@
-{"last_attempt_at": "2026-12-19T09:27:39Z", "pt": {"error": "USCIS processing-times tool blocked by Cloudflare (\"Sorry, you have been blocked\"), Ray ID a6c55ea31c932f1c (refresh a6c55ec6a9862f1c); no data read, pt_relay.json unchanged", "ok": false}, "schema": "relay-status-1", "visa": {"error": "", "ok": true}}
+{
+  "last_attempt_at": "2026-12-26T09:29:24Z",
+  "pt": {
+    "error": "USCIS processing-times tool blocked by Cloudflare (\"Sorry, you have been blocked\"), Ray ID a6ff0d741bfdd938; no data read, pt_relay.json unchanged",
+    "ok": false
+  },
+  "schema": "relay-status-1",
+  "visa": {
+    "error": "",
+    "ok": true
+  }
+}
