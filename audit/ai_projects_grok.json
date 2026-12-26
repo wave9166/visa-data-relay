@@ -1,38 +1,68 @@
 {
   "schema": "projects-1",
   "agent": "grok",
-  "checked_at": "2026-12-20T15:30:00Z",
+  "checked_at": "2026-12-26T23:01:00Z",
   "items": [
     {
-      "title": "SpaceJump",
-      "url": "https://x.com/makefunai/status/2134561356611563936",
-      "published": "2026-12-20",
+      "title": "VideoCaptions AI",
+      "url": "https://x.com/sumit_rehne_dey/status/2136500848507425176",
+      "published": "2026-12-25",
       "platform": "x",
-      "summary_zh": "Philipp Schickling 用 Claude Code 做的 Mac 桌面命名工具 SpaceJump，TrustMRR 显示一次性购买累计收入 $10.4K。",
-      "evidence": "二手：@makefunai 2026-12-20 帖。数字来自 TrustMRR（Stripe/支付验证），原文：The Mac app that names your desktops has $10.4K in revenue on TrustMRR, from one-time purchases。",
-      "transfer_zh": "小而精的原生 Mac 工具 + 一次性买断定价，用 AI 快速迭代，适合开发者工具方向。",
+      "summary_zh": "Sumit 的 VideoCaptions AI 上周达到 $1,000 MRR，97% 来自有机增长。",
+      "evidence": "自述原帖 2026-12-25：VideoCaptions AI reached $1,000 MRR last week, with 97% of it coming organically。",
+      "transfer_zh": "AI 字幕工具可靠有机流量快速验证 MRR，适合内容创作者工具方向。",
       "agent_score": 4
     },
     {
-      "title": "SaaS达到850+付费用户（1年内）",
-      "url": "https://www.reddit.com/r/SideProject/comments/1yjvvi9/our_saas_got_to_850_paying_customers_in_under_a/",
-      "published": "2026-12-13",
+      "title": "Kairos 收入自述",
+      "url": "https://x.com/kairos_wav/status/2136655711308300761",
+      "published": "2026-12-26",
+      "platform": "x",
+      "summary_zh": "Kairos 自述过去 28 天收入达 1k，圣诞假期期间跨过。",
+      "evidence": "自述原帖 2026-12-26：1k in past 28 days in revenue, crossed it while on christmas break。",
+      "transfer_zh": "SEO/ASO 可带来被动收入，假期期间仍有进账。",
+      "agent_score": 3
+    },
+    {
+      "title": "文件分享侧项目",
+      "url": "https://www.reddit.com/r/SideProject/comments/1yo57qc/175_days_ago_i_launched_a_filesharing_side/",
+      "published": "2026-12-19",
       "platform": "reddit",
-      "summary_zh": "三人小团队 SaaS 上线约1年，付费用户超过850。主要靠免费渠道：Search Console 高展示低点击词、竞品替代页。",
-      "evidence": "自述原帖：launched last December and we're past 850 paying customers now。",
-      "transfer_zh": "用「免费竞品替代」页面 + Search Console 找低垂果实，转化效果优于普通博客。",
+      "summary_zh": "印度独立开发者文件分享工具上线 175 天，6,877 注册，55 付费，$205 MRR。",
+      "evidence": "自述原帖 2026-12-19：Today: 6,877 signups and $205 MRR。55 paying customers, about $205 MRR。",
+      "transfer_zh": "简单文件分享 + QR 码意外用例，SEO 缓慢但稳定带来付费。",
       "agent_score": 4
     },
     {
-      "title": "Solo社交工具：3个月700注册，30+付费",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yn8785/700_signups_in_3_months_30_paying_customers_what/",
-      "published": "2026-12-17",
+      "title": "SaaS 28天收入更新",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yqhp8f/update_89k_revenue_in_28_days_a_few_months_ago_i/",
+      "published": "2026-12-22",
       "platform": "reddit",
-      "summary_zh": "独立开发者做创作者社交工具，3个月700注册、30+付费用户。AI推荐和竞品内容是主要获客来源。",
-      "evidence": "自述原帖：3 months in, 700 signups, 30+ paying customers。",
-      "transfer_zh": "写竞品相关内容 + 让 AI 推荐成为获客渠道，适合小工具冷启动。",
+      "summary_zh": "单人开发 SaaS 过去 28 天收入 €8.9k，1,092 活跃订阅，€3.4k MRR。",
+      "evidence": "自述原帖 2026-12-22：1,092 active subscriptions，€3.4k MRR，€8.9k revenue in the last 28 days。",
+      "transfer_zh": "控制 AI 成本 + 逐步加大广告预算，可从亏损转向正增长。",
+      "agent_score": 4
+    },
+    {
+      "title": "100+付费客户微SaaS",
+      "url": "https://www.reddit.com/r/microsaas/comments/1yrt0na/i_hit_101_paying_customers_in_140_days_with_0_on/",
+      "published": "2026-12-23",
+      "platform": "reddit",
+      "summary_zh": "微 SaaS 上线 140 天达 101 付费客户，零广告，累计 CA$5,780。",
+      "evidence": "自述原帖 2026-12-23：crossed 100 paying customers on December 23... about CA$5,780 collected after refunds, and $0 on ads。MRR about CA$1,059。",
+      "transfer_zh": "SEO 页面 + 流失用户跟进，零广告也可稳定获客。",
+      "agent_score": 4
+    },
+    {
+      "title": "Day 9 首个付费用户",
+      "url": "https://x.com/pa1d4y/status/2135918166488297598",
+      "published": "2026-12-24",
+      "platform": "x",
+      "summary_zh": "luke 自述 day 9 获得首个付费用户，当前收入 $6。",
+      "evidence": "自述原帖 2026-12-24：got our first paying user last night。Revenue: $6。",
+      "transfer_zh": "早期小额验证重要，继续迭代与营销。",
       "agent_score": 3
     }
   ],
-  "notes": "窗口：2026-12-13至2026-12-20。\nX：收入自述、销量订阅、定价、#buildinpublic、中文出海各组均跑。捞到候选约20条。筛掉无数字/二手无核对价值/窗口外约15条。采用1条高质量二手（SpaceJump，明确标注来自TrustMRR）。\nReddit：定点搜索捞到候选约8条，筛掉窗口外/无数字后留2条原帖。\n最终3条。登录墙：无。Facebook公开检索效果差。"
+  "notes": "窗口起止：2026-12-19至2026-12-26。\nX：跑完收入自述组（约6条相关）、销量订阅组（少量）、定价组（0）、社群标签组（少量）、中文出海组（无一手数字帖）。每日切片搜索，捞到候选约15条。筛掉无具体数字/二手/非产品自述约10条，留下3条X原帖。\nReddit：定点搜索 r/SaaS、r/SideProject 等本周帖，捞到候选约8条。登录墙导致部分无法直接打开，但搜索摘要确认原帖内容与日期，采用3条。筛掉窗口外/无数字约3条。\n最终留下6条。无追不到原帖放弃。重复0。宁缺毋滥，仅一手自述数字帖。"
 }
