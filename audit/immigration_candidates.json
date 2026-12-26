@@ -1,45 +1,33 @@
 {
   "schema": "imm-1",
-  "checked_at": "2026-12-19T10:51:17Z",
-  "window_from": "2026-12-12",
-  "window_to": "2026-12-19",
+  "checked_at": "2026-12-26T10:54:20Z",
+  "window_from": "2026-12-19",
+  "window_to": "2026-12-26",
   "items": [
     {
-      "title": "Amending the Premium Processing Timeframe",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25482.htm",
-      "source_type": "official",
-      "published": "2026-12-15",
-      "type": "rule",
-      "applies_to": "EB-1A",
-      "summary_zh": "DHS拟议EB-1A加急由15延至30个工作日，并改时钟起算、暂停及不退费情形；意见征集至2027-02-16，尚未生效。",
-      "evidence": "extend the timeframe from 15 to 30 business days for petitions filed for aliens with extraordinary ability and outstanding professors and researchers; comments must be submitted on or before February 16, 2027; timeframe will only begin on the date USCIS has received all prerequisites for adjudication",
-      "reason": "直接改变EB-1A加急时限，且时钟起算与暂停规则亦涉及NIW、O-1等加急类别。",
+      "title": "January 2027 Visa Bulletin: EB-1 India moves to June 1, 2023",
+      "url": "https://belongwise.com/news/january-2027-visa-bulletin-eb1-india-moves-to-june-2023/",
+      "source_type": "media",
+      "published": "2026-12-22",
+      "type": "bulletin",
+      "applies_to": "EB-1/EB-2 通用",
+      "summary_zh": "2027年1月排期：EB-1中国表A至2023-10-01，EB-2中国至2022-04-01，其他地区EB-2至2026-01-01。",
+      "evidence": "EB-1 China Aug 1, 2023 to Oct 1, 2023; EB-2 China Oct 1, 2021 to Apr 1, 2022; EB-2 all other countries Apr 1, 2025 to Jan 1, 2026; retrogression may be necessary in the upcoming months",
+      "reason": "EB-1A与NIW申请人的表A排期直接决定签证或绿卡最终批准时点。",
       "muse_score": 5
     },
     {
-      "title": "Executive Order 14442--Protecting Americans From Foreign Extremism",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm",
+      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: January 2027",
+      "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-132",
       "source_type": "official",
-      "published": "2026-12-15",
-      "type": "policy",
-      "applies_to": "EB-1/EB-2 通用",
-      "summary_zh": "12月9日签署的行政令12月15日刊登联邦公报：领事官审签证须考虑八类行为言论，移民签证另加一项；USCIS须依法调整指引。",
-      "evidence": "consular officers consider whether an alien has engaged in or expressed support for (i)-(viii) listed conduct; for immigrant visas, whether an alien bears any animus towards the citizens, culture, Government, institutions, or founding principles of the United States; USCIS shall adjust its guidance to further the objectives of this order",
-      "reason": "EB-1A/NIW走领事处理或境内调整身份时均可能受新增审查考虑因素影响，O-1签证亦在签证审理范围内。",
-      "muse_score": 4
-    },
-    {
-      "title": "USCIS Processing Times Dec 2026: EB-1A, NIW and O-1",
-      "url": "https://visarchitect.com/blog/uscis-processing-times-december-2026-eb1a-niw-o1",
-      "source_type": "media",
       "published": null,
-      "type": "processing",
+      "type": "bulletin",
       "applies_to": "EB-1/EB-2 通用",
-      "summary_zh": "USCIS 12月15日刷新审理时间：EB-1A常规36至37.5个月，NIW 32.5至37个月，O类17至21个月。",
-      "evidence": "USCIS updated its Check Case Processing Times tool with a posting date of 15 December 2026; EB-1A 36 to 37.5 months; NIW 32.5 to 37 months; O petitions 17 to 21 months; posted time is how long it took to complete 80% of cases decided over the past six months",
-      "reason": "常规审理时长直接影响EB-1A/NIW/O-1是否使用加急及时间规划。",
+      "summary_zh": "USCIS公布2027年1月表B：EB-1中国2024-07-01，EB-2中国2023-01-01，其他地区EB-2为2026-08-15。",
+      "evidence": "January 2027 Dates for Filing for Employment-Based Adjustment of Status Applications: 1st C / CHINA-mainland born 01JUL24; 2nd 15AUG26 / CHINA-mainland born 01JAN23",
+      "reason": "在美EB-1A与NIW申请人能否于2027年1月递交I-485取决于该表B日期。",
       "muse_score": 4
     }
   ],
-  "notes": "窗口2026-12-12至2026-12-19。2027年1月排期表截至12月16至18日公开报道仍未发布，未收预测；USCIS政策手册本窗口未见EB-1A/NIW/O-1相关更新（最近为12月9日地址报告等）；AAO本窗口未检索到新的EB-1A/NIW先例决定。12月11日第十一巡回法院Pons-Puig判决在窗口外未重复收录，行政令以12月15日联邦公报刊登收录。审理时间条目原文未标文章发布日期，published写null，12月15日为USCIS工具张贴日期。"
+  "notes": "国务院2027年1月排期页本次抓取返回403，表A日期以2026-12-22媒体原文及USCIS表B页交叉核对；USCIS页未显示发布日期，故published为null。窗口内未检出EB-1A/NIW/O-1相关新规、费用、政策手册更新或AAO新决定的一手发布；12月15日加急处理拟议规则、12月18日非法居留政策在窗口外，未收录。"
 }
